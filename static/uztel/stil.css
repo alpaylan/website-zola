@@ -168,7 +168,7 @@ p { margin: 0 0 1em; }
 .form form { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin-top: 18px; }
 .form label { display: block; font-size: 14.5px; font-weight: 500; color: var(--kahve); }
 .form .tam { grid-column: 1 / -1; }
-.form input, .form select { display: block; width: 100%; height: 48px; margin-top: 6px; padding: 0 12px; border: 1px solid #A08C78; border-radius: 2px; background: #fff; color: var(--murekkep); font: 16px var(--sans); }
+.form input, .form select { display: block; width: 100%; min-width: 0; height: 48px; margin-top: 6px; padding: 0 12px; border: 1px solid #A08C78; border-radius: 2px; background: #fff; color: var(--murekkep); font: 16px var(--sans); }
 .form select { appearance: none; background: #fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' fill='none' stroke='%234A3324' stroke-width='1.5'%3E%3Cpath d='M3.5 6l4.5 4.5L12.5 6'/%3E%3C/svg%3E") no-repeat right 12px center / 16px; padding-right: 36px; }
 .form fieldset { border: 0; margin: 0; padding: 0; }
 .form legend { padding: 0; font-size: 14.5px; font-weight: 500; color: var(--kahve); margin-bottom: 6px; }
@@ -201,7 +201,8 @@ p { margin: 0 0 1em; }
 /* ---------- Hesaplama araçları ---------- */
 .taslak { background: #8C2F1B; color: #fff; padding: 10px var(--kenar); font-size: 14.5px; text-align: center; }
 .araclar { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 420px), 1fr)); gap: 28px; align-items: start; }
-.arac form { grid-template-columns: 1fr 1fr; }
+/* alanlar dar ekranda alt alta; etiket iki satıra düşse de kutular hizalı kalsın */
+.arac form { grid-template-columns: repeat(auto-fit, minmax(min(100%, 210px), 1fr)); align-items: end; }
 .arac label small { font-weight: 400; color: var(--soluk); }
 .sonuclar { display: grid; gap: 12px; margin-top: 20px; }
 .sonuclar:empty { display: none; }
@@ -213,3 +214,7 @@ p { margin: 0 0 1em; }
 .sonuc .uyari { color: #8C2F1B; }
 .sonuc .uyari b { display: inline; color: inherit; font-size: inherit; }
 .sonuc.gecmis { border-left-color: #8C2F1B; }
+
+/* iOS Safari tarih kutusu: kendi çizimini kapat, metni sola ve dikeyde ortaya al, boşken çökmesin */
+.form input[type="date"] { -webkit-appearance: none; appearance: none; min-height: 48px; line-height: 46px; text-align: left; }
+.form input[type="date"]::-webkit-date-and-time-value { text-align: left; margin: 0; min-height: 46px; line-height: 46px; }
