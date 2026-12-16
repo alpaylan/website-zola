@@ -1,5 +1,5 @@
 /* Uztel Hukuk ve Danışmanlık — tek stil dosyası. Çerçeve yok, kütüphane yok. */
-@font-face { font-family: "Caslon"; font-display: swap; src: url(font/caslon-display-tr.woff2) format("woff2");
+@font-face { font-family: "Cormorant"; font-display: swap; font-weight: 300 700; src: url(font/cormorant-garamond-tr.woff2) format("woff2");
   unicode-range: U+20-7E, U+A0-FF, U+11E-11F, U+130-131, U+15E-15F, U+2013-2014, U+2018-2019, U+201C-201D, U+2026; }
 
 :root {
@@ -8,7 +8,7 @@
   --murekkep: #2A211B; --soluk: #6B5E54;
   --altin: #B98A35; --altin-yazi: #805C1C; /* metin için: krem zeminlerde WCAG AA */ --altin-acik: #E2BE6A;
   --cizgi: rgba(74, 51, 36, .16);
-  --serif: "Caslon", "Libre Caslon Display", Georgia, "Times New Roman", serif;
+  --serif: "Cormorant", "Cormorant Garamond", Georgia, "Times New Roman", serif;
   --sans: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
   --kenar: clamp(16px, 4vw, 40px);
 }
@@ -20,9 +20,9 @@ img { max-width: 100%; height: auto; display: block; }
 a { color: var(--kahve); text-underline-offset: 3px; text-decoration-thickness: 1px; }
 a:hover { color: var(--kahve-koyu); }
 :focus-visible { outline: 2px solid var(--altin-yazi); outline-offset: 2px; }
-h1, h2 { font-family: var(--serif); font-weight: 400; color: var(--kahve); line-height: 1.12; margin: 0 0 .5em; letter-spacing: -.005em; }
-h1 { font-size: clamp(38px, 6vw, 68px); }
-h2 { font-size: clamp(30px, 4vw, 44px); }
+h1, h2 { font-family: var(--serif); font-weight: 500; color: var(--kahve); line-height: 1.08; margin: 0 0 .5em; letter-spacing: -.005em; }
+h1 { font-size: clamp(42px, 6.6vw, 76px); }
+h2 { font-size: clamp(33px, 4.4vw, 50px); }
 h3 { font-size: 18px; line-height: 1.35; font-weight: 600; color: var(--kahve); margin: 0 0 .4em; }
 p { margin: 0 0 1em; }
 .kap { max-width: 1120px; margin: 0 auto; padding: 0 var(--kenar); }
@@ -57,9 +57,9 @@ p { margin: 0 0 1em; }
 /* ---------- Açılış ---------- */
 .acilis { padding: clamp(56px, 10vw, 120px) 0 clamp(48px, 8vw, 96px); border-bottom: 1px solid var(--cizgi); overflow: hidden; }
 .acilis .kap { display: grid; grid-template-columns: 1fr auto; align-items: center; gap: 40px; }
-.acilis h1 { max-width: 12ch; margin-bottom: .35em; }
+.acilis h1 { max-width: 16ch; text-wrap: balance; margin-bottom: .35em; }
 .acilis .tanim { font-size: 19px; color: var(--soluk); max-width: 34em; }
-.acilis .uc { font-family: var(--serif); color: var(--altin-yazi); font-size: 20px; letter-spacing: .04em; margin: 0 0 28px; }
+.acilis .uc { font-family: var(--serif); font-weight: 600; color: var(--altin-yazi); font-size: 22px; letter-spacing: .04em; margin: 0 0 28px; }
 .acilis .dugmeler { display: flex; flex-wrap: wrap; gap: 12px; }
 .acilis .amblem { width: clamp(180px, 24vw, 300px); opacity: .95; }
 @media (max-width: 780px) { .acilis .kap { grid-template-columns: 1fr; } .acilis .amblem { display: none; } }
@@ -75,8 +75,7 @@ p { margin: 0 0 1em; }
 .alanlar li { background: var(--krem); }
 .alanlar a { display: flex; flex-direction: column; height: 100%; padding: 28px 26px 24px; text-decoration: none; color: inherit; transition: background .2s; }
 .alanlar a:hover { background: var(--kagit); }
-.alanlar .sira { font-family: var(--serif); color: var(--altin-yazi); font-size: 22px; margin-bottom: 14px; }
-.alanlar h3 { font-family: var(--serif); font-weight: 400; font-size: 27px; margin-bottom: 4px; }
+.alanlar h3 { font-family: var(--serif); font-weight: 600; font-size: 29px; margin-bottom: 4px; }
 .alanlar .kanun { font-size: 13px; color: var(--soluk); letter-spacing: .03em; margin-bottom: 12px; }
 .alanlar p { color: var(--murekkep); font-size: 16px; flex: 1; }
 .alanlar .daha { font-size: 15px; font-weight: 500; color: var(--kahve); margin: 0; }
@@ -85,7 +84,7 @@ p { margin: 0 0 1em; }
 /* Adımlar */
 .adimlar { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 28px; counter-reset: a; }
 .adimlar li { border-top: 2px solid var(--altin); padding-top: 18px; }
-.adimlar .sira { font-family: var(--serif); font-size: 30px; color: var(--altin-yazi); line-height: 1; margin-bottom: 12px; }
+.adimlar .sira { font-family: var(--serif); font-weight: 600; font-size: 32px; color: var(--altin-yazi); line-height: 1; margin-bottom: 12px; }
 .adimlar p { color: var(--soluk); margin: 0; font-size: 16px; }
 
 /* Konular (alt sayfa) */
@@ -125,20 +124,20 @@ p { margin: 0 0 1em; }
 .kartlar a { display: flex; flex-direction: column; height: 100%; padding: 26px; background: var(--kagit); border: 1px solid var(--cizgi); border-top: 3px solid var(--altin); text-decoration: none; color: inherit; transition: border-color .2s; }
 .kartlar a:hover { border-color: var(--altin); }
 .kartlar .etiket { margin-bottom: 10px; }
-.kartlar h3 { font-family: var(--serif); font-weight: 400; font-size: 24px; }
+.kartlar h3 { font-family: var(--serif); font-weight: 600; font-size: 26px; line-height: 1.2; }
 .kartlar p { color: var(--soluk); font-size: 16px; flex: 1; }
 .kartlar .daha { margin: 0; font-weight: 500; font-size: 15px; color: var(--kahve); }
 
 /* ---------- Alt sayfa başlığı ---------- */
 .bant { padding: clamp(48px, 8vw, 88px) 0 clamp(36px, 5vw, 56px); border-bottom: 1px solid var(--cizgi); background: var(--krem-koyu); }
-.bant h1 { font-size: clamp(36px, 5.5vw, 60px); max-width: 18ch; }
+.bant h1 { font-size: clamp(40px, 6vw, 66px); max-width: 18ch; }
 .bant .kanun { font-size: 14px; letter-spacing: .04em; color: var(--altin-yazi); margin: -4px 0 14px; font-weight: 600; }
 .bant .ozet { font-size: 19px; color: var(--soluk); max-width: 36em; }
 .geri { display: inline-block; margin-top: 8px; font-size: 15px; }
 
 /* Yazı metni */
 .metin { max-width: 720px; }
-.metin h2 { font-size: clamp(26px, 3.2vw, 32px); margin: 1.6em 0 .5em; }
+.metin h2 { font-size: clamp(29px, 3.5vw, 35px); margin: 1.6em 0 .5em; }
 .metin > :first-child { margin-top: 0; }
 
 /* Dayanaklar */
@@ -165,7 +164,7 @@ p { margin: 0 0 1em; }
 
 /* Form */
 .form { padding: clamp(22px, 4vw, 32px); background: var(--kagit); border: 1px solid var(--cizgi); border-top: 3px solid var(--altin); }
-.form h3 { font-family: var(--serif); font-weight: 400; font-size: 28px; margin-bottom: 4px; }
+.form h3 { font-family: var(--serif); font-weight: 600; font-size: 30px; margin-bottom: 4px; }
 .form > p { color: var(--soluk); font-size: 15px; }
 .form form { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin-top: 18px; }
 .form label { display: block; font-size: 14.5px; font-weight: 500; color: var(--kahve); }
