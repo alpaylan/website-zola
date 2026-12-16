@@ -1,0 +1,177 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<title>İşe iade ve ihbar süresi hesaplama · Av. Alptuğ Tel</title>
+<link rel="canonical" href="https://www.uztelhukuk.com/hesaplama/ise-iade-ihbar-suresi">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="tr_TR">
+<meta property="og:site_name" content="Uztel Hukuk ve Danışmanlık">
+<meta property="og:title" content="İşe iade ve ihbar süresi hesaplama · Av. Alptuğ Tel">
+<meta property="og:description" content="Fesih bildiriminden sonra kaçırılmaması gereken tarihleri hesaplayın.">
+<meta property="og:url" content="https://www.uztelhukuk.com/hesaplama/ise-iade-ihbar-suresi">
+<meta property="og:image" content="https://www.uztelhukuk.com/logo/onizleme.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="description" content="Fesih bildiriminden sonra kaçırılmaması gereken tarihleri hesaplayın. Arabulucuya başvuru, dava açma, işe başlama ve ihbar süreleri.">
+<meta name="theme-color" content="#E9DFCE">
+<link rel="icon" type="image/svg+xml" href="../logo/uztel-amblem.svg">
+<link rel="preload" href="../font/cormorant-garamond-tr.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../stil.css?v=59711edf">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebApplication","name":"İşe iade ve ihbar süresi hesaplama","description":"Fesih bildiriminden sonra kaçırılmaması gereken tarihleri hesaplayın.","url":"https://www.uztelhukuk.com/hesaplama/ise-iade-ihbar-suresi","inLanguage":"tr-TR","applicationCategory":"UtilitiesApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"TRY"},"provider":{"@type":"LegalService","@id":"https://www.uztelhukuk.com/#buro","name":"Uztel Hukuk ve Danışmanlık","url":"https://www.uztelhukuk.com/"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Ana sayfa","item":"https://www.uztelhukuk.com/"},{"@type":"ListItem","position":2,"name":"İş Hukuku","item":"https://www.uztelhukuk.com/alanlar/is-hukuku"},{"@type":"ListItem","position":3,"name":"İşe iade ve ihbar süresi hesaplama","item":"https://www.uztelhukuk.com/hesaplama/ise-iade-ihbar-suresi"}]}]}</script>
+</head>
+<body>
+<header class="ust">
+  <div class="kap">
+    <a class="marka" href="../" aria-label="Uztel Hukuk ve Danışmanlık: ana sayfa"><img src="../logo/uztel-yatay-koyu.svg" alt="Uztel Hukuk ve Danışmanlık" width="155" height="40"></a>
+    <nav aria-label="Ana menü">
+      <a href="../#alanlar">Alanlar</a>
+      <a href="../#hakkinda">Hakkında</a>
+      <a href="../#yazilar">Yazılar</a>
+      <a href="../#iletisim">İletişim</a>
+      <a class="ara" href="tel:+905532342895">0553 234 28 95</a>
+    </nav>
+  </div>
+</header>
+<main>
+<div class="taslak" role="note">Taslak: hesaplama kuralları Av. Alptuğ Tel tarafından kontrol edilene kadar bu sayfa yalnızca önizlemedir.</div>
+<section class="bant" aria-labelledby="baslik">
+  <div class="kap">
+    <div class="etiket">Hesaplama aracı · İş Hukuku</div>
+    <h1 id="baslik">İşe iade ve ihbar süresi hesaplama</h1>
+    <p class="ozet">Fesih bildirimi aldıysanız kaçırmamanız gereken tarihleri hesaplayın. Sonuçlar genel bilgi içindir; dosyanıza özgü durumlar süreleri değiştirebilir.</p>
+    <a class="geri" href="../alanlar/is-hukuku">← İş Hukuku</a>
+  </div>
+</section>
+<section class="bolum">
+  <div class="kap araclar">
+    <div class="form arac" id="iade">
+      <h3>İşe iade süreleri</h3>
+      <p>Bildiğiniz tarihleri girin; sonuçlar hemen hesaplanır.</p>
+      <form onsubmit="return false">
+        <label class="tam">Fesih bildiriminin size tebliğ edildiği tarih<input type="date" name="teblig"></label>
+        <label class="tam">Arabuluculuk son tutanağının düzenlendiği tarih <small>(varsa)</small><input type="date" name="tutanak"></label>
+        <label class="tam">İşe iade kararının kesinleşip size tebliğ edildiği tarih <small>(varsa)</small><input type="date" name="karar"></label>
+      </form>
+      <div class="sonuclar" aria-live="polite"></div>
+    </div>
+    <div class="form arac" id="ihbar">
+      <h3>İhbar süresi</h3>
+      <p>Kıdeminize göre yasal ihbar süresini ve sözleşmenin sona ereceği tarihi gösterir.</p>
+      <form onsubmit="return false">
+        <label>İşe giriş tarihi<input type="date" name="giris"></label>
+        <label>Fesih bildiriminin tebliğ tarihi<input type="date" name="bildirim"></label>
+      </form>
+      <div class="sonuclar" aria-live="polite"></div>
+    </div>
+  </div>
+</section>
+<section class="bolum koyu">
+  <div class="kap">
+    <div class="etiket">Nasıl hesaplanır?</div>
+    <h2>Hesaplamada kullanılan kurallar</h2>
+    <article class="metin">
+      <ul>
+        <li>Arabulucuya başvuru: fesih bildiriminin tebliğinden itibaren <b>bir ay</b> (4857 sayılı Kanun m.20).</li>
+        <li>Dava açma: arabuluculuk son tutanağının düzenlendiği tarihten itibaren <b>iki hafta</b> (m.20).</li>
+        <li>İşe başlamak için işverene başvuru: kesinleşen kararın tebliğinden itibaren <b>on iş günü</b> (m.21).</li>
+        <li>İhbar süreleri: altı aydan az çalışmada iki, altı aydan bir buçuk yıla kadar dört, bir buçuk yıldan üç yıla kadar altı, üç yıldan fazla çalışmada sekiz hafta (m.17). Bunlar en az sürelerdir; sözleşmeyle artırılabilir.</li>
+        <li>Ay olarak belirlenen süre son ayda başlangıç gününe karşılık gelen günde, hafta olarak belirlenen süre son haftanın aynı gününde biter. Son gün resmî tatile rastlarsa süre izleyen ilk iş günü biter (HMK m.92, 93).</li>
+        <li>On iş günü hesaplanırken pazar günleri ve resmî tatiller sayılmaz. Cumartesi, daha erken ve güvenli sonuç vermesi için iş günü sayılır.</li>
+        <li>Hesaplayıcı sabit tarihli resmî tatilleri ve 2026–2027 dini bayramlarını bilir. Diğer yıllar için bayram günlerini ayrıca kontrol edin.</li>
+      </ul>
+      <section class="kaynak" aria-label="Dayanaklar"><h2>Dayanaklar</h2><ul>
+        <li><a href="https://www.mevzuat.gov.tr/MevzuatMetin/1.5.4857.pdf" target="_blank" rel="noopener">4857 sayılı İş Kanunu, m.17, 20, 21</a></li>
+        <li><a href="https://www.mevzuat.gov.tr/MevzuatMetin/1.5.6100.pdf" target="_blank" rel="noopener">6100 sayılı Hukuk Muhakemeleri Kanunu, m.92, 93</a></li>
+        <li><a href="https://www.mevzuat.gov.tr/MevzuatMetin/1.5.2429.pdf" target="_blank" rel="noopener">2429 sayılı Ulusal Bayram ve Genel Tatiller Hakkında Kanun</a></li>
+      </ul></section>
+    </article>
+    <p class="not"><strong>Bilgilendirme notu</strong>Bu sitedeki içerikler, 1136 sayılı Avukatlık Kanunu ve Türkiye Barolar Birliği meslek kuralları çerçevesinde yalnızca bilgilendirme amacı taşır. Her dosyanın koşulları farklıdır.</p>
+    <div class="cagri-satir"><a class="buton" href="../#iletisim">Görüşme talebi <span aria-hidden="true">→</span></a><a class="buton ikincil" href="tel:+905532342895"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h4l2 5l-2.5 1.5a11 11 0 0 0 5 5l1.5 -2.5l5 2v4a2 2 0 0 1 -2 2a16 16 0 0 1 -15 -15a2 2 0 0 1 2 -2"/></svg>0553 234 28 95</a></div>
+  </div>
+</section>
+</main>
+<footer class="alt">
+  <div class="kap">
+    <img src="../logo/uztel-logo-kahve.svg" alt="Uztel Hukuk ve Danışmanlık" width="150" height="98" loading="lazy">
+    <p><a href="https://www.google.com/maps/search/?api=1&amp;query=%C3%87oban%C3%A7e%C5%9Fme%20Mahallesi%20Sanayi%20Caddesi%20No%3A44%20Bah%C3%A7elievler%20%C4%B0stanbul" target="_blank" rel="noopener">Çobançeşme Mahallesi Sanayi Caddesi No:44 D Blok Daire:106 Bahçelievler/İstanbul</a></p>
+    <p><a href="tel:+905532342895">0553 234 28 95</a> · <a href="mailto:av.alptugtel@gmail.com">av.alptugtel@gmail.com</a> · <a href="https://www.instagram.com/alptugtel" target="_blank" rel="noopener">Instagram</a></p>
+    <p>© 2026 Uztel Hukuk ve Danışmanlık · <a href="../kvkk">KVKK aydınlatma metni</a></p>
+  </div>
+</footer>
+<nav class="cubuk" aria-label="Hızlı iletişim">
+  <a href="tel:+905532342895"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h4l2 5l-2.5 1.5a11 11 0 0 0 5 5l1.5 -2.5l5 2v4a2 2 0 0 1 -2 2a16 16 0 0 1 -15 -15a2 2 0 0 1 2 -2"/></svg>Ara</a>
+  <a href="https://wa.me/905532342895?text=Merhaba%2C%20bilgi%20almak%20istiyorum." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21l1.65 -3.8a9 9 0 1 1 3.4 2.9l-5.05 .9"/><path d="M9 10a.5 .5 0 0 0 1 0v-1a.5 .5 0 0 0 -1 0v1a5 5 0 0 0 5 5h1a.5 .5 0 0 0 0 -1h-1a.5 .5 0 0 0 0 1"/></svg>WhatsApp</a>
+</nav>
+<script>
+(() => {
+  const SABIT = ["01-01", "04-23", "05-01", "05-19", "07-15", "08-30", "10-29"], SABIT_YARIM = ["10-28"];
+  const DINI = {  // Ramazan ve Kurban Bayramı; yarim = arife (öğleden sonra tatil)
+    2026: { tam: ["03-20", "03-21", "03-22", "05-27", "05-28", "05-29", "05-30"], yarim: ["03-19", "05-26"] },
+    2027: { tam: ["03-09", "03-10", "03-11", "05-16", "05-17", "05-18", "05-19"], yarim: ["03-08", "05-15"] },
+  };
+  const GUN = 864e5;
+  const oku = (v) => { if (!v) return null; const [y, m, d] = v.split("-").map(Number); return new Date(Date.UTC(y, m - 1, d)); };
+  const gunEkle = (t, n) => new Date(t.getTime() + n * GUN);
+  const ayEkle = (t, n) => { const y = t.getUTCFullYear(), m = t.getUTCMonth() + n, son = new Date(Date.UTC(y, m + 1, 0)).getUTCDate();
+                             return new Date(Date.UTC(y, m, Math.min(t.getUTCDate(), son))); };
+  const anahtar = (t) => t.toISOString().slice(5, 10);
+  const yaz = (t) => t.toLocaleDateString("tr-TR", { day: "numeric", month: "long", year: "numeric", weekday: "long", timeZone: "UTC" });
+  const resmiTatil = (t) => { const d = DINI[t.getUTCFullYear()], k = anahtar(t);
+                              return SABIT.includes(k) ? "resmî tatil" : d && d.tam.includes(k) ? "dini bayram" : null; };
+  const tatil = (t) => t.getUTCDay() === 0 ? "pazar günü" : t.getUTCDay() === 6 ? "cumartesi günü" : resmiTatil(t);
+  const yarimGun = (t) => { const d = DINI[t.getUTCFullYear()], k = anahtar(t); return SABIT_YARIM.includes(k) || !!(d && d.yarim.includes(k)); };
+  const bilinmeyen = (a, b) => { for (let y = a.getUTCFullYear(); y <= b.getUTCFullYear(); y++) if (!DINI[y]) return true; return false; };
+  const isGunuEkle = (t, n) => { let x = t; while (n > 0) { x = gunEkle(x, 1); if (x.getUTCDay() !== 0 && !resmiTatil(x)) n--; } return x; };
+  const bugun = (() => { const n = new Date(); return new Date(Date.UTC(n.getFullYear(), n.getMonth(), n.getDate())); })();
+  const hata = (m) => `<div class="sonuc gecmis"><p class="uyari">${m}</p></div>`;
+
+  function sonuc(baslik, bas, son, aciklama, uzar) {
+    let notlar = "", gercek = son;
+    if (uzar && tatil(son)) {
+      while (tatil(gercek)) gercek = gunEkle(gercek, 1);
+      notlar += `<p class="not-satir">Takvimdeki son gün (${yaz(son)}) ${tatil(son)} olduğu için süre izleyen ilk iş günü biter (HMK m.93).</p>`;
+    }
+    if (yarimGun(gercek)) notlar += `<p class="uyari">Bu gün yarım gün resmî tatil (arife). Sürenin ne zaman dolduğu tartışmalı olabilir; bu tarihten önce başvurun.</p>`;
+    if (bilinmeyen(bas, gercek)) notlar += `<p class="uyari">Bu tarihler arasındaki dini bayram günleri hesaplayıcıda yok; son günün bayrama denk gelmediğini kontrol edin.</p>`;
+    const kalan = Math.round((gercek - bugun) / GUN);
+    const durum = kalan < 0 ? `<p class="uyari"><b>Bu süre geçmiş görünüyor.</b> Yine de bir avukata danışın; tebliğ tarihi gibi ayrıntılar sonucu değiştirebilir.</p>`
+                : `<p>${kalan === 0 ? "Son gün bugün." : `Bugünden itibaren ${kalan} gün kaldı.`} Son güne bırakmayın.</p>`;
+    return `<div class="sonuc${kalan < 0 ? " gecmis" : ""}"><b>${baslik}</b><span class="tarih">${yaz(gercek)}</span><p>${aciklama}</p>${durum}${notlar}</div>`;
+  }
+
+  function iade() {
+    const f = document.querySelector("#iade form"), t = oku(f.teblig.value), tu = oku(f.tutanak.value), k = oku(f.karar.value);
+    let h = "";
+    if (t) h += sonuc("Arabulucuya başvuru için son gün", t, ayEkle(t, 1), "Fesih bildiriminin tebliğinden itibaren bir ay (4857 sayılı Kanun m.20).", true);
+    if (tu) h += t && tu < t ? hata("Son tutanak tarihi, fesih bildiriminin tebliğinden önce olamaz.")
+                : sonuc("İşe iade davası için son gün", tu, gunEkle(tu, 14), "Arabuluculuk son tutanağının düzenlendiği tarihten itibaren iki hafta (m.20).", true);
+    if (k) h += sonuc("İşe başlamak için işverene başvuru son günü", k, isGunuEkle(k, 10),
+                      "Kesinleşen kararın tebliğinden itibaren on iş günü (m.21). Bu sürede başvurulmazsa fesih geçerli sayılır.", false);
+    document.querySelector("#iade .sonuclar").innerHTML = h;
+  }
+
+  function ihbar() {
+    const f = document.querySelector("#ihbar form"), g = oku(f.giris.value), b = oku(f.bildirim.value), out = document.querySelector("#ihbar .sonuclar");
+    if (!g || !b) { out.innerHTML = ""; return; }
+    if (b < g) { out.innerHTML = hata("Bildirim tarihi, işe giriş tarihinden önce olamaz."); return; }
+    // m.17: altı aydan az → 2; altı aydan bir buçuk yıla kadar → 4; bir buçuk yıldan üç yıla kadar → 6; üç yıldan fazla → 8 hafta
+    const hafta = b < ayEkle(g, 6) ? 2 : b <= ayEkle(g, 18) ? 4 : b <= ayEkle(g, 36) ? 6 : 8;
+    let y = 0, m = 0;
+    while (ayEkle(g, (y + 1) * 12) <= b) y++;
+    while (ayEkle(g, y * 12 + m + 1) <= b) m++;
+    const gun = Math.round((b - ayEkle(g, y * 12 + m)) / GUN), son = gunEkle(b, hafta * 7);
+    out.innerHTML =
+      `<div class="sonuc"><b>Bildirim tarihindeki kıdeminiz</b><span class="tarih">${y} yıl ${m} ay ${gun} gün</span></div>` +
+      `<div class="sonuc"><b>Yasal ihbar süresi</b><span class="tarih">${hafta} hafta</span><p>4857 sayılı Kanun m.17. Bunlar en az sürelerdir; sözleşmenizde daha uzun bir süre olabilir.</p></div>` +
+      `<div class="sonuc"><b>Sözleşmenin sona ereceği tarih</b><span class="tarih">${yaz(son)}</span><p>Bildirimin tebliğinden itibaren ${hafta} hafta. İşveren, ihbar süresine ait ücreti peşin ödeyerek sözleşmeyi hemen de feshedebilir (m.17).</p></div>`;
+  }
+
+  document.querySelectorAll("#iade input").forEach((i) => i.addEventListener("input", iade));
+  document.querySelectorAll("#ihbar input").forEach((i) => i.addEventListener("input", ihbar));
+  iade(); ihbar();   // tarayıcı geri dönüşte değerleri doldurmuşsa
+})();
+</script>
+</body>
+</html>

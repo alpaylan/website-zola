@@ -197,3 +197,19 @@ p { margin: 0 0 1em; }
   .cubuk svg { width: 20px; height: 20px; }
   body { padding-bottom: calc(54px + env(safe-area-inset-bottom)); }
 }
+
+/* ---------- Hesaplama araçları ---------- */
+.taslak { background: #8C2F1B; color: #fff; padding: 10px var(--kenar); font-size: 14.5px; text-align: center; }
+.araclar { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 420px), 1fr)); gap: 28px; align-items: start; }
+.arac form { grid-template-columns: 1fr 1fr; }
+.arac label small { font-weight: 400; color: var(--soluk); }
+.sonuclar { display: grid; gap: 12px; margin-top: 20px; }
+.sonuclar:empty { display: none; }
+.sonuc { padding: 14px 16px; background: var(--krem); border-left: 3px solid var(--altin); }
+.sonuc b { display: block; font-size: 14.5px; font-weight: 600; color: var(--kahve); }
+.sonuc .tarih { display: block; font-family: var(--serif); font-weight: 600; font-variant-numeric: lining-nums; font-size: 26px; line-height: 1.2; color: var(--kahve); margin: 2px 0 6px; }
+.sonuc p { margin: 0 0 4px; font-size: 14.5px; color: var(--soluk); }
+.sonuc p:last-child { margin-bottom: 0; }
+.sonuc .uyari { color: #8C2F1B; }
+.sonuc .uyari b { display: inline; color: inherit; font-size: inherit; }
+.sonuc.gecmis { border-left-color: #8C2F1B; }
