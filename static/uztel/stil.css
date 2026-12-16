@@ -3,10 +3,10 @@
   unicode-range: U+20-7E, U+A0-FF, U+11E-11F, U+130-131, U+15E-15F, U+2013-2014, U+2018-2019, U+201C-201D, U+2026; }
 
 :root {
-  --krem: #F4EEE3; --krem-koyu: #EAE1D2; --kagit: #FBF8F1;
+  --krem: #E9DFCE; --krem-koyu: #DDD0BA; --kagit: #F3ECE0;
   --kahve: #4A3324; --kahve-koyu: #3A2719;
-  --murekkep: #2A211B; --soluk: #6B5E54;
-  --altin: #B98A35; --altin-yazi: #805C1C; /* metin için: krem zeminlerde WCAG AA */ --altin-acik: #E2BE6A;
+  --murekkep: #2A211B; --soluk: #5F5249;
+  --altin: #B98A35; --altin-yazi: #6E5014; /* metin için: krem zeminlerde WCAG AA */ --altin-acik: #E2BE6A;
   --cizgi: rgba(74, 51, 36, .16);
   --serif: "Cormorant", "Cormorant Garamond", Georgia, "Times New Roman", serif;
   --sans: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
@@ -30,8 +30,8 @@ p { margin: 0 0 1em; }
 .gizli { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
 
 /* ---------- Üst menü ---------- */
-.ust { position: sticky; top: 0; z-index: 10; background: rgba(244, 238, 227, .96); border-bottom: 1px solid var(--cizgi); }
-@supports (backdrop-filter: blur(8px)) { .ust { background: rgba(244, 238, 227, .85); backdrop-filter: blur(8px); } }
+.ust { position: sticky; top: 0; z-index: 10; background: rgba(233, 223, 206, .96); border-bottom: 1px solid var(--cizgi); }
+@supports (backdrop-filter: blur(8px)) { .ust { background: rgba(233, 223, 206, .85); backdrop-filter: blur(8px); } }
 .ust .kap { display: flex; align-items: center; justify-content: space-between; gap: 16px; min-height: 68px; }
 .marka img { height: 40px; width: auto; }
 .ust nav { display: flex; align-items: center; gap: clamp(18px, 2.6vw, 34px); font-size: 12.5px; font-weight: 600; letter-spacing: .14em; text-transform: uppercase; }
