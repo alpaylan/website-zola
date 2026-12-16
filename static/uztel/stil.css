@@ -84,7 +84,6 @@ p { margin: 0 0 1em; }
 /* Adımlar */
 .adimlar { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 28px; counter-reset: a; }
 .adimlar li { border-top: 2px solid var(--altin); padding-top: 18px; }
-.adimlar .sira { font-family: var(--serif); font-weight: 600; font-size: 32px; color: var(--altin-yazi); line-height: 1; margin-bottom: 12px; }
 .adimlar p { color: var(--soluk); margin: 0; font-size: 16px; }
 
 /* Konular (alt sayfa) */
