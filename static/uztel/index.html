@@ -20,7 +20,7 @@
 <meta name="description" content="Uztel Hukuk ve Danışmanlık: her dosya, kendi dengesiyle.">
 <meta name="theme-color" content="#F4EEE3">
 <link rel="icon" type="image/svg+xml" href="logo/uztel-amblem.svg">
-<link rel="preload" href="font/caslon-display-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="font/caslon-display-tr.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="stil.css">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"LegalService","name":"Uztel Hukuk ve Danışmanlık","url":"https://www.uztelhukuk.com/","image":"https://www.uztelhukuk.com/logo/onizleme.jpg","telephone":"+905532342895","email":"av.alptugtel@gmail.com","address":{"@type":"PostalAddress","streetAddress":"Çobançeşme Mahallesi Sanayi Caddesi No:44 D Blok Daire:106","addressLocality":"Bahçelievler","addressRegion":"İstanbul","addressCountry":"TR"},"founder":{"@type":"Person","name":"Alptuğ Tel","jobTitle":"Avukat"},"sameAs":["https://www.instagram.com/alptugtel"]}</script>
 </head>
@@ -136,9 +136,9 @@
     <div class="ikili">
       <div class="form">
         <h3>Görüşme talebi</h3>
-        <p>Size uygun zamanı seçin. Randevu, büro sizi arayınca kesinleşir.</p>
-        <noscript><p>Form için JavaScript gerekir. Görüşme talebi için 0553 234 28 95 numarasını arayabilirsiniz.</p></noscript>
-        <form id="gorusme">
+        <p>Size uygun zamanı seçin; talebiniz WhatsApp'ta hazır mesaj olarak açılır. Randevu, büro sizi arayınca kesinleşir.</p>
+        <noscript><p>Form için JavaScript gerekir. Görüşme talebi için 0553 234 28 95 numarasını arayabilir ya da <a href="https://wa.me/905532342895?text=Merhaba%2C%20bilgi%20almak%20istiyorum.">WhatsApp'tan yazabilirsiniz</a>.</p></noscript>
+        <form id="gorusme" novalidate>
           <label>Adınız ve soyadınız<input name="ad" autocomplete="name" maxlength="80" minlength="3" required></label>
           <label>Telefon numaranız<input name="telefon" type="tel" inputmode="tel" autocomplete="tel" maxlength="20" placeholder="05xx xxx xx xx" required></label>
           <label>Konu<select name="konu" required><option value="">Seçin</option><option>Sigorta Hukuku</option><option>İş Hukuku</option><option>Kira Hukuku</option><option>Vergi Hukuku</option><option>Aile Hukuku</option><option>Ceza Hukuku</option><option>Emin değilim</option></select></label>
@@ -146,9 +146,8 @@
           <fieldset class="tam"><legend>Uygun saat</legend><div class="secim">
             <label><input type="radio" name="saat" value="Öğleden önce" checked>Öğleden önce</label>
             <label><input type="radio" name="saat" value="Öğleden sonra">Öğleden sonra</label></div></fieldset>
-          <label class="tuzak" aria-hidden="true">Boş bırakın<input name="web" tabindex="-1" autocomplete="off"></label>
           <p class="durum tam" role="status" aria-live="polite"></p>
-          <button class="buton tam">Gönder</button>
+          <button class="buton tam"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21l1.65 -3.8a9 9 0 1 1 3.4 2.9l-5.05 .9"/><path d="M9 10a.5 .5 0 0 0 1 0v-1a.5 .5 0 0 0 -1 0v1a5 5 0 0 0 5 5h1a.5 .5 0 0 0 0 -1h-1a.5 .5 0 0 0 0 1"/></svg>WhatsApp ile gönder</button>
           <p class="kucuk tam">Bilgileriniz yalnızca görüşme talebiniz için kullanılır. <a href="kvkk">KVKK aydınlatma metni</a></p>
         </form>
       </div>
@@ -187,23 +186,23 @@
     g.setDate(g.getDate() + 1);
     if (g.getDay() % 6) { const t = g.toLocaleDateString("tr-TR", { day: "numeric", month: "long" }) + " " + g.toLocaleDateString("tr-TR", { weekday: "long" }); n.push(t); f.elements.gun.add(new Option(t)); }
   }
-  const durum = f.querySelector(".durum"), dugme = f.querySelector("button"), tel = f.elements.telefon;
+  const durum = f.querySelector(".durum"), tel = f.elements.telefon;
   const numara = (v) => { let r = v.replace(/\D/g, ""); if (r.startsWith("90") && r.length === 12) r = r.slice(1); if (r.length === 10) r = "0" + r; return r.replace(/^90/, "0"); };
   tel.addEventListener("input", () => tel.setCustomValidity(""));
-  f.addEventListener("submit", async (e) => {
+  // Sunucu yok: talep, WhatsApp'ta hazır mesaj olarak açılır; kişi "Gönder"e basınca büroya ulaşır.
+  f.addEventListener("submit", (e) => {
     e.preventDefault(); durum.className = "durum tam"; durum.textContent = "";
     tel.setCustomValidity(/^0\d{10}$/.test(numara(tel.value)) ? "" : "Numarayı başında 0 ile, 11 hane yazın.");
     if (!f.reportValidity()) return;
-    const v = Object.fromEntries(new FormData(f)); v.ad = v.ad.trim(); v.telefon = numara(v.telefon);
-    dugme.disabled = true; dugme.textContent = "Gönderiliyor…";
-    try {
-      const y = await fetch("/api/gorusme", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(v) });
-      if (!y.ok) throw 0;
-      f.reset(); durum.classList.add("tamam");
-      durum.textContent = `Talebiniz alındı: ${v.konu} · ${v.gun}, ${v.saat.toLocaleLowerCase("tr-TR")}. Randevuyu kesinleştirmek için büro sizi arayacak.`;
-    } catch {
-      durum.innerHTML = 'Talep gönderilemedi. Lütfen tekrar deneyin ya da <a href="tel:+905532342895">0553 234 28 95</a> numarasını arayın.';
-    } finally { dugme.disabled = false; dugme.textContent = "Gönder"; }
+    const v = Object.fromEntries(new FormData(f));
+    const mesaj = ["Merhaba, görüşme talebinde bulunmak istiyorum.", "", `Ad soyad: ${v.ad.trim()}`,
+      `Telefon: ${numara(v.telefon).replace(/(\d{4})(\d{3})(\d\d)(\d\d)/, "$1 $2 $3 $4")}`, `Konu: ${v.konu}`,
+      `Uygun gün: ${v.gun}`, `Uygun saat: ${v.saat}`].join("\n");
+    const url = "https://wa.me/905532342895?text=" + encodeURIComponent(mesaj);
+    const w = window.open(url, "_blank");   // "noopener" verilirse her zaman null döner; opener'ı elle kesiyoruz
+    if (w) w.opener = null; else location.href = url;
+    durum.classList.add("tamam");
+    durum.innerHTML = 'Mesajınız WhatsApp\'ta hazırlandı. Talebin büroya ulaşması için WhatsApp\'ta <b>Gönder</b>\'e basın. WhatsApp açılmadıysa <a href="tel:+905532342895">0553 234 28 95</a> numarasını arayabilirsiniz.';
   });
 })();
 </script>
