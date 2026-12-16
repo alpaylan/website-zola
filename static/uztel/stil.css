@@ -57,7 +57,7 @@ p { margin: 0 0 1em; }
 /* ---------- Açılış ---------- */
 .acilis { padding: clamp(56px, 10vw, 120px) 0 clamp(48px, 8vw, 96px); border-bottom: 1px solid var(--cizgi); overflow: hidden; }
 .acilis .kap { display: grid; grid-template-columns: 1fr auto; align-items: center; gap: 40px; }
-.acilis h1 { max-width: 16ch; text-wrap: balance; margin-bottom: .35em; }
+.acilis h1 { font-size: clamp(36px, 6.6vw, 76px); max-width: 16ch; text-wrap: balance; margin-bottom: .35em; }
 .acilis .tanim { font-size: 19px; color: var(--soluk); max-width: 34em; }
 .acilis .uc { font-family: var(--serif); font-weight: 600; color: var(--altin-yazi); font-size: 22px; letter-spacing: .04em; margin: 0 0 28px; }
 .acilis .dugmeler { display: flex; flex-wrap: wrap; gap: 12px; }
