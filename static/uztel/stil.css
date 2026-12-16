@@ -71,11 +71,11 @@ p { margin: 0 0 1em; }
 .giris { color: var(--soluk); max-width: 46em; margin-bottom: 32px; }
 
 /* Uygulama alanları (ana sayfa) */
-.alanlar { list-style: none; margin: 36px 0 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 1px; background: var(--cizgi); border: 1px solid var(--cizgi); }
-.alanlar li { background: var(--krem); }
+.alanlar { list-style: none; margin: 36px 0 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 240px), 1fr)); gap: 1px; }
+.alanlar li { background: var(--krem); box-shadow: 0 0 0 1px var(--cizgi); }
 .alanlar a { display: flex; flex-direction: column; height: 100%; padding: 28px 26px 24px; text-decoration: none; color: inherit; transition: background .2s; }
 .alanlar a:hover { background: var(--kagit); }
-.alanlar h3 { font-family: var(--serif); font-weight: 600; font-size: 29px; margin-bottom: 4px; }
+.alanlar h3 { font-family: var(--serif); font-weight: 600; font-size: 27px; margin-bottom: 4px; }
 .alanlar .kanun { font-size: 13px; color: var(--soluk); letter-spacing: .03em; margin-bottom: 12px; }
 .alanlar p { color: var(--murekkep); font-size: 16px; flex: 1; }
 .alanlar .daha { font-size: 15px; font-weight: 500; color: var(--kahve); margin: 0; }
@@ -218,3 +218,44 @@ p { margin: 0 0 1em; }
 /* iOS Safari tarih kutusu: kendi çizimini kapat, metni sola ve dikeyde ortaya al, boşken çökmesin */
 .form input[type="date"] { -webkit-appearance: none; appearance: none; min-height: 48px; line-height: 46px; text-align: left; }
 .form input[type="date"]::-webkit-date-and-time-value { text-align: left; margin: 0; min-height: 46px; line-height: 46px; }
+
+/* ---------- Örnek dilekçeler ---------- */
+.dilekce-metin { white-space: pre-wrap; overflow-wrap: anywhere; margin: 12px 0 14px; padding: clamp(18px, 4vw, 32px); background: #fff; border: 1px solid var(--cizgi); border-top: 3px solid var(--altin);
+  font: 15.5px/1.7 var(--sans); color: var(--murekkep); }
+.kopya { display: inline-flex; align-items: center; min-height: 44px; padding: 0 18px; border: 1px solid var(--kahve); border-radius: 2px; background: transparent; color: var(--kahve); font: 500 15px/1 var(--sans); cursor: pointer; }
+.kopya:hover { background: var(--kahve); color: var(--krem); }
+.ornek-not { font-size: 14.5px; color: var(--soluk); }
+.dilekce-liste { list-style: none; margin: 0; padding: 0; columns: 2 300px; column-gap: 40px; }
+.dilekce-liste li { break-inside: avoid; border-top: 1px solid var(--cizgi); }
+.dilekce-liste a { display: block; padding: 13px 24px 13px 0; text-decoration: none; color: var(--kahve); font-weight: 500; position: relative; }
+.dilekce-liste a::after { content: "→"; position: absolute; right: 4px; color: var(--altin-yazi); }
+.dilekce-liste a:hover { color: var(--altin-yazi); }
+.hepsi { margin: 28px 0 0; }
+
+/* Alan sayfalarının sonundaki ilgili sayfalar */
+.bagli { margin-top: 28px; font-size: 15.5px; }
+.bagli p { margin: 0 0 6px; font-weight: 600; color: var(--kahve); }
+.bagli ul { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 8px 20px; }
+
+/* Hakkımda, ekip */
+.unvan { font-family: var(--serif); font-weight: 600; font-size: 22px; color: var(--altin-yazi); margin-bottom: 18px; }
+.ekip { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 300px)); gap: 28px; }
+.ekip li { background: var(--kagit); border: 1px solid var(--cizgi); padding-bottom: 20px; }
+.ekip img { width: 100%; margin-bottom: 16px; }
+.ekip h3, .ekip p, .ekip a { margin-left: 20px; margin-right: 20px; }
+.ekip h3 { font-family: var(--serif); font-size: 26px; font-weight: 600; margin-bottom: 0; }
+.ekip .gorev { color: var(--altin-yazi); font-weight: 600; margin-bottom: 4px; }
+.ekip p { font-size: 15px; color: var(--soluk); margin-bottom: 10px; }
+
+/* Telefonda: menü beş başlığa sığsın; 16 alan kartı kısa kalsın */
+@media (max-width: 780px) {
+  .ust nav { gap: 0 clamp(10px, 3.4vw, 26px); flex-wrap: wrap; letter-spacing: .06em; font-size: 11px; }
+}
+@media (max-width: 600px) {
+  .alanlar a { padding: 16px 44px 16px 20px; position: relative; }
+  .alanlar a::after { content: "→"; position: absolute; right: 18px; top: 50%; transform: translateY(-50%); color: var(--altin-yazi); font-size: 20px; }
+  .alanlar h3 { font-size: 25px; margin: 0; }
+  .alanlar .kanun { margin: 0; }
+  .alanlar p { display: none; }
+}
+@media (max-width: 430px) { .ust nav .genis { display: none; } }
