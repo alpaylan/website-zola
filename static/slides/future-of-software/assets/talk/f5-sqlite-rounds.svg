@@ -1,0 +1,428 @@
+<svg id="ephyra-rounds" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 862 580" width="862" height="580" role="img" aria-labelledby="ephyra-rounds-svgtitle ephyra-rounds-svgdesc">
+<title id="ephyra-rounds-svgtitle">Ephyra reached more of SQLite each round</title>
+<desc id="ephyra-rounds-svgdesc">Over 37 rounds the SQL features the generator uses grow from 79 to 261, and coverage of SQLite&#8217;s instrumented counters grows from 35.9% to 74.1%. The biggest jump, from 55.8% to 72.7%, comes in round 29, when the generator adds FTS5, R-Tree and Geopoly. 26 bugs are found along the way, including the sum(b ORDER BY a) wrong result in round 8.</desc>
+<style>
+#ephyra-rounds .ephyra-rounds-t{font-family:NationalWeb-Book,'National 2',Roboto,'Helvetica Neue',Helvetica,Arial,sans-serif}
+#ephyra-rounds .ephyra-rounds-m{font-family:RobotoMono,'Roboto Mono',ui-monospace,Menlo,Consolas,'Courier New',monospace}
+#ephyra-rounds .ephyra-rounds-ttl{font-size:27px;font-weight:700}
+#ephyra-rounds .ephyra-rounds-src{font-size:11px}
+#ephyra-rounds #ephyra-rounds-cover{animation:ephyra-rounds-cover 16.0s linear infinite}
+#ephyra-rounds #ephyra-rounds-cursor{animation:ephyra-rounds-cursor-x 16.0s linear infinite,ephyra-rounds-cursor-o 16.0s linear infinite}
+#ephyra-rounds #ephyra-rounds-data{animation:ephyra-rounds-data 16.0s linear infinite}
+#ephyra-rounds #ephyra-rounds-ft{animation:ephyra-rounds-ft 16.0s linear infinite}
+#ephyra-rounds #ephyra-rounds-ct{animation:ephyra-rounds-ct 16.0s linear infinite}
+#ephyra-rounds #ephyra-rounds-ft0{animation:ephyra-rounds-ft0 16.0s linear infinite}
+#ephyra-rounds #ephyra-rounds-ft1{animation:ephyra-rounds-ft1 16.0s linear infinite}
+#ephyra-rounds #ephyra-rounds-ft2{animation:ephyra-rounds-ft2 16.0s linear infinite}
+#ephyra-rounds #ephyra-rounds-ft3{animation:ephyra-rounds-ft3 16.0s linear infinite}
+#ephyra-rounds #ephyra-rounds-ft4{animation:ephyra-rounds-ft4 16.0s linear infinite}
+#ephyra-rounds #ephyra-rounds-ft5{animation:ephyra-rounds-ft5 16.0s linear infinite}
+#ephyra-rounds #ephyra-rounds-ft6{animation:ephyra-rounds-ft6 16.0s linear infinite}
+#ephyra-rounds #ephyra-rounds-ft7{animation:ephyra-rounds-ft7 16.0s linear infinite}
+#ephyra-rounds #ephyra-rounds-ft8{animation:ephyra-rounds-ft8 16.0s linear infinite}
+#ephyra-rounds #ephyra-rounds-ft9{animation:ephyra-rounds-ft9 16.0s linear infinite}
+#ephyra-rounds #ephyra-rounds-ft10{animation:ephyra-rounds-ft10 16.0s linear infinite}
+#ephyra-rounds #ephyra-rounds-ft11{animation:ephyra-rounds-ft11 16.0s linear infinite}
+#ephyra-rounds #ephyra-rounds-ft12{animation:ephyra-rounds-ft12 16.0s linear infinite}
+#ephyra-rounds #ephyra-rounds-ft13{animation:ephyra-rounds-ft13 16.0s linear infinite}
+#ephyra-rounds #ephyra-rounds-ft14{animation:ephyra-rounds-ft14 16.0s linear infinite}
+#ephyra-rounds #ephyra-rounds-ft15{animation:ephyra-rounds-ft15 16.0s linear infinite}
+#ephyra-rounds #ephyra-rounds-ft16{animation:ephyra-rounds-ft16 16.0s linear infinite}
+#ephyra-rounds #ephyra-rounds-ct0{animation:ephyra-rounds-ct0 16.0s linear infinite}
+#ephyra-rounds #ephyra-rounds-ct1{animation:ephyra-rounds-ct1 16.0s linear infinite}
+#ephyra-rounds #ephyra-rounds-ct2{animation:ephyra-rounds-ct2 16.0s linear infinite}
+#ephyra-rounds #ephyra-rounds-ct3{animation:ephyra-rounds-ct3 16.0s linear infinite}
+#ephyra-rounds #ephyra-rounds-ct4{animation:ephyra-rounds-ct4 16.0s linear infinite}
+#ephyra-rounds #ephyra-rounds-ct5{animation:ephyra-rounds-ct5 16.0s linear infinite}
+#ephyra-rounds #ephyra-rounds-ct6{animation:ephyra-rounds-ct6 16.0s linear infinite}
+#ephyra-rounds #ephyra-rounds-ct7{animation:ephyra-rounds-ct7 16.0s linear infinite}
+#ephyra-rounds #ephyra-rounds-ct8{animation:ephyra-rounds-ct8 16.0s linear infinite}
+#ephyra-rounds #ephyra-rounds-ct9{animation:ephyra-rounds-ct9 16.0s linear infinite}
+#ephyra-rounds #ephyra-rounds-ct10{animation:ephyra-rounds-ct10 16.0s linear infinite}
+#ephyra-rounds #ephyra-rounds-ct11{animation:ephyra-rounds-ct11 16.0s linear infinite}
+#ephyra-rounds #ephyra-rounds-ct12{animation:ephyra-rounds-ct12 16.0s linear infinite}
+#ephyra-rounds #ephyra-rounds-ct13{animation:ephyra-rounds-ct13 16.0s linear infinite}
+#ephyra-rounds #ephyra-rounds-ct14{animation:ephyra-rounds-ct14 16.0s linear infinite}
+#ephyra-rounds #ephyra-rounds-ct15{animation:ephyra-rounds-ct15 16.0s linear infinite}
+#ephyra-rounds #ephyra-rounds-ct16{animation:ephyra-rounds-ct16 16.0s linear infinite}
+#ephyra-rounds #ephyra-rounds-ct17{animation:ephyra-rounds-ct17 16.0s linear infinite}
+#ephyra-rounds #ephyra-rounds-ct18{animation:ephyra-rounds-ct18 16.0s linear infinite}
+#ephyra-rounds #ephyra-rounds-ct19{animation:ephyra-rounds-ct19 16.0s linear infinite}
+#ephyra-rounds #ephyra-rounds-ct20{animation:ephyra-rounds-ct20 16.0s linear infinite}
+#ephyra-rounds #ephyra-rounds-ct21{animation:ephyra-rounds-ct21 16.0s linear infinite}
+#ephyra-rounds #ephyra-rounds-ct22{animation:ephyra-rounds-ct22 16.0s linear infinite}
+#ephyra-rounds #ephyra-rounds-cnt0{animation:ephyra-rounds-cnt0 16.0s linear infinite}
+#ephyra-rounds #ephyra-rounds-cnt1{animation:ephyra-rounds-cnt1 16.0s linear infinite}
+#ephyra-rounds #ephyra-rounds-cnt2{animation:ephyra-rounds-cnt2 16.0s linear infinite}
+#ephyra-rounds #ephyra-rounds-cnt3{animation:ephyra-rounds-cnt3 16.0s linear infinite}
+#ephyra-rounds #ephyra-rounds-cnt4{animation:ephyra-rounds-cnt4 16.0s linear infinite}
+#ephyra-rounds #ephyra-rounds-cnt5{animation:ephyra-rounds-cnt5 16.0s linear infinite}
+#ephyra-rounds #ephyra-rounds-cnt6{animation:ephyra-rounds-cnt6 16.0s linear infinite}
+#ephyra-rounds #ephyra-rounds-cnt7{animation:ephyra-rounds-cnt7 16.0s linear infinite}
+#ephyra-rounds #ephyra-rounds-cnt8{animation:ephyra-rounds-cnt8 16.0s linear infinite}
+#ephyra-rounds #ephyra-rounds-cnt9{animation:ephyra-rounds-cnt9 16.0s linear infinite}
+#ephyra-rounds #ephyra-rounds-cnt10{animation:ephyra-rounds-cnt10 16.0s linear infinite}
+#ephyra-rounds #ephyra-rounds-cnt11{animation:ephyra-rounds-cnt11 16.0s linear infinite}
+#ephyra-rounds #ephyra-rounds-cnt12{animation:ephyra-rounds-cnt12 16.0s linear infinite}
+#ephyra-rounds #ephyra-rounds-cnt13{animation:ephyra-rounds-cnt13 16.0s linear infinite}
+#ephyra-rounds #ephyra-rounds-cnt14{animation:ephyra-rounds-cnt14 16.0s linear infinite}
+#ephyra-rounds #ephyra-rounds-rl1{animation:ephyra-rounds-rl1 16.0s linear infinite}
+#ephyra-rounds #ephyra-rounds-rl2{animation:ephyra-rounds-rl2 16.0s linear infinite}
+#ephyra-rounds #ephyra-rounds-rl3{animation:ephyra-rounds-rl3 16.0s linear infinite}
+#ephyra-rounds #ephyra-rounds-rl4{animation:ephyra-rounds-rl4 16.0s linear infinite}
+#ephyra-rounds #ephyra-rounds-rl5{animation:ephyra-rounds-rl5 16.0s linear infinite}
+#ephyra-rounds #ephyra-rounds-rl6{animation:ephyra-rounds-rl6 16.0s linear infinite}
+#ephyra-rounds #ephyra-rounds-rl7{animation:ephyra-rounds-rl7 16.0s linear infinite}
+#ephyra-rounds #ephyra-rounds-rl8{animation:ephyra-rounds-rl8 16.0s linear infinite}
+#ephyra-rounds #ephyra-rounds-rl9{animation:ephyra-rounds-rl9 16.0s linear infinite}
+#ephyra-rounds #ephyra-rounds-rl10{animation:ephyra-rounds-rl10 16.0s linear infinite}
+#ephyra-rounds #ephyra-rounds-rl11{animation:ephyra-rounds-rl11 16.0s linear infinite}
+#ephyra-rounds #ephyra-rounds-rl12{animation:ephyra-rounds-rl12 16.0s linear infinite}
+#ephyra-rounds #ephyra-rounds-rl13{animation:ephyra-rounds-rl13 16.0s linear infinite}
+#ephyra-rounds #ephyra-rounds-rl14{animation:ephyra-rounds-rl14 16.0s linear infinite}
+#ephyra-rounds #ephyra-rounds-rl15{animation:ephyra-rounds-rl15 16.0s linear infinite}
+#ephyra-rounds #ephyra-rounds-rl16{animation:ephyra-rounds-rl16 16.0s linear infinite}
+#ephyra-rounds #ephyra-rounds-rl17{animation:ephyra-rounds-rl17 16.0s linear infinite}
+#ephyra-rounds #ephyra-rounds-rl18{animation:ephyra-rounds-rl18 16.0s linear infinite}
+#ephyra-rounds #ephyra-rounds-rl19{animation:ephyra-rounds-rl19 16.0s linear infinite}
+#ephyra-rounds #ephyra-rounds-rl20{animation:ephyra-rounds-rl20 16.0s linear infinite}
+#ephyra-rounds #ephyra-rounds-rl21{animation:ephyra-rounds-rl21 16.0s linear infinite}
+#ephyra-rounds #ephyra-rounds-rl22{animation:ephyra-rounds-rl22 16.0s linear infinite}
+#ephyra-rounds #ephyra-rounds-rl23{animation:ephyra-rounds-rl23 16.0s linear infinite}
+#ephyra-rounds #ephyra-rounds-rl24{animation:ephyra-rounds-rl24 16.0s linear infinite}
+#ephyra-rounds #ephyra-rounds-rl25{animation:ephyra-rounds-rl25 16.0s linear infinite}
+#ephyra-rounds #ephyra-rounds-rl26{animation:ephyra-rounds-rl26 16.0s linear infinite}
+#ephyra-rounds #ephyra-rounds-rl27{animation:ephyra-rounds-rl27 16.0s linear infinite}
+#ephyra-rounds #ephyra-rounds-rl28{animation:ephyra-rounds-rl28 16.0s linear infinite}
+#ephyra-rounds #ephyra-rounds-rl29{animation:ephyra-rounds-rl29 16.0s linear infinite}
+#ephyra-rounds #ephyra-rounds-rl30{animation:ephyra-rounds-rl30 16.0s linear infinite}
+#ephyra-rounds #ephyra-rounds-rl31{animation:ephyra-rounds-rl31 16.0s linear infinite}
+#ephyra-rounds #ephyra-rounds-rl32{animation:ephyra-rounds-rl32 16.0s linear infinite}
+#ephyra-rounds #ephyra-rounds-rl33{animation:ephyra-rounds-rl33 16.0s linear infinite}
+#ephyra-rounds #ephyra-rounds-rl34{animation:ephyra-rounds-rl34 16.0s linear infinite}
+#ephyra-rounds #ephyra-rounds-rl35{animation:ephyra-rounds-rl35 16.0s linear infinite}
+#ephyra-rounds #ephyra-rounds-rl36{animation:ephyra-rounds-rl36 16.0s linear infinite}
+#ephyra-rounds #ephyra-rounds-rl37{animation:ephyra-rounds-rl37 16.0s linear infinite}
+#ephyra-rounds #ephyra-rounds-bug0{animation:ephyra-rounds-bug0 16.0s linear infinite}
+#ephyra-rounds #ephyra-rounds-bug1{animation:ephyra-rounds-bug1 16.0s linear infinite}
+#ephyra-rounds #ephyra-rounds-bug2{animation:ephyra-rounds-bug2 16.0s linear infinite}
+#ephyra-rounds #ephyra-rounds-bug3{animation:ephyra-rounds-bug3 16.0s linear infinite}
+#ephyra-rounds #ephyra-rounds-bug4{animation:ephyra-rounds-bug4 16.0s linear infinite}
+#ephyra-rounds #ephyra-rounds-bug5{animation:ephyra-rounds-bug5 16.0s linear infinite}
+#ephyra-rounds #ephyra-rounds-bug6{animation:ephyra-rounds-bug6 16.0s linear infinite}
+#ephyra-rounds #ephyra-rounds-bug7{animation:ephyra-rounds-bug7 16.0s linear infinite}
+#ephyra-rounds #ephyra-rounds-bug8{animation:ephyra-rounds-bug8 16.0s linear infinite}
+#ephyra-rounds #ephyra-rounds-bug9{animation:ephyra-rounds-bug9 16.0s linear infinite}
+#ephyra-rounds #ephyra-rounds-bug10{animation:ephyra-rounds-bug10 16.0s linear infinite}
+#ephyra-rounds #ephyra-rounds-bug11{animation:ephyra-rounds-bug11 16.0s linear infinite}
+#ephyra-rounds #ephyra-rounds-bug12{animation:ephyra-rounds-bug12 16.0s linear infinite}
+#ephyra-rounds #ephyra-rounds-bug13{animation:ephyra-rounds-bug13 16.0s linear infinite}
+#ephyra-rounds #ephyra-rounds-bug14{animation:ephyra-rounds-bug14 16.0s linear infinite}
+#ephyra-rounds #ephyra-rounds-bug15{animation:ephyra-rounds-bug15 16.0s linear infinite}
+#ephyra-rounds #ephyra-rounds-bug16{animation:ephyra-rounds-bug16 16.0s linear infinite}
+#ephyra-rounds #ephyra-rounds-bug17{animation:ephyra-rounds-bug17 16.0s linear infinite}
+#ephyra-rounds #ephyra-rounds-bug18{animation:ephyra-rounds-bug18 16.0s linear infinite}
+#ephyra-rounds #ephyra-rounds-bug19{animation:ephyra-rounds-bug19 16.0s linear infinite}
+#ephyra-rounds #ephyra-rounds-bug20{animation:ephyra-rounds-bug20 16.0s linear infinite}
+#ephyra-rounds #ephyra-rounds-bug21{animation:ephyra-rounds-bug21 16.0s linear infinite}
+#ephyra-rounds #ephyra-rounds-bug22{animation:ephyra-rounds-bug22 16.0s linear infinite}
+#ephyra-rounds #ephyra-rounds-bug23{animation:ephyra-rounds-bug23 16.0s linear infinite}
+#ephyra-rounds #ephyra-rounds-bug24{animation:ephyra-rounds-bug24 16.0s linear infinite}
+#ephyra-rounds #ephyra-rounds-bug25{animation:ephyra-rounds-bug25 16.0s linear infinite}
+#ephyra-rounds #ephyra-rounds-tlpmark{animation:ephyra-rounds-tlpmark 16.0s linear infinite}
+#ephyra-rounds #ephyra-rounds-ftsmark{animation:ephyra-rounds-ftsmark 16.0s linear infinite}
+@keyframes ephyra-rounds-cover{0%{transform:translate(260.0px,0.0px)}5.833%{transform:translate(274.7px,0.0px)}7.916%{transform:translate(289.4px,0.0px)}10%{transform:translate(304.2px,0.0px)}12.083%{transform:translate(318.9px,0.0px)}14.166%{transform:translate(333.6px,0.0px)}16.25%{transform:translate(348.3px,0.0px)}18.333%{transform:translate(363.1px,0.0px)}20.416%{transform:translate(377.8px,0.0px)}22.5%{transform:translate(392.5px,0.0px)}24.583%{transform:translate(407.2px,0.0px)}26.666%{transform:translate(421.9px,0.0px)}28.75%{transform:translate(436.7px,0.0px)}30.833%{transform:translate(451.4px,0.0px)}32.916%{transform:translate(466.1px,0.0px)}35%{transform:translate(480.8px,0.0px)}37.083%{transform:translate(495.6px,0.0px)}39.166%{transform:translate(510.3px,0.0px)}41.25%{transform:translate(525.0px,0.0px)}43.333%{transform:translate(539.7px,0.0px)}45.417%{transform:translate(554.4px,0.0px)}47.5%{transform:translate(569.2px,0.0px)}49.583%{transform:translate(583.9px,0.0px)}51.667%{transform:translate(598.6px,0.0px)}53.75%{transform:translate(613.3px,0.0px)}55.833%{transform:translate(628.1px,0.0px)}57.917%{transform:translate(642.8px,0.0px)}60%{transform:translate(657.5px,0.0px)}62.083%{transform:translate(672.2px,0.0px)}64.167%{transform:translate(686.9px,0.0px)}66.25%{transform:translate(701.7px,0.0px)}68.333%{transform:translate(716.4px,0.0px)}70.417%{transform:translate(731.1px,0.0px)}72.5%{transform:translate(745.8px,0.0px)}74.583%{transform:translate(760.6px,0.0px)}76.667%{transform:translate(775.3px,0.0px)}78.75%{transform:translate(790.0px,0.0px)}100%{transform:translate(790.0px,0.0px)}}
+@keyframes ephyra-rounds-cursor-x{0%{transform:translateX(260.0px)}5.833%{transform:translateX(274.7px)}7.916%{transform:translateX(289.4px)}10%{transform:translateX(304.2px)}12.083%{transform:translateX(318.9px)}14.166%{transform:translateX(333.6px)}16.25%{transform:translateX(348.3px)}18.333%{transform:translateX(363.1px)}20.416%{transform:translateX(377.8px)}22.5%{transform:translateX(392.5px)}24.583%{transform:translateX(407.2px)}26.666%{transform:translateX(421.9px)}28.75%{transform:translateX(436.7px)}30.833%{transform:translateX(451.4px)}32.916%{transform:translateX(466.1px)}35%{transform:translateX(480.8px)}37.083%{transform:translateX(495.6px)}39.166%{transform:translateX(510.3px)}41.25%{transform:translateX(525.0px)}43.333%{transform:translateX(539.7px)}45.417%{transform:translateX(554.4px)}47.5%{transform:translateX(569.2px)}49.583%{transform:translateX(583.9px)}51.667%{transform:translateX(598.6px)}53.75%{transform:translateX(613.3px)}55.833%{transform:translateX(628.1px)}57.917%{transform:translateX(642.8px)}60%{transform:translateX(657.5px)}62.083%{transform:translateX(672.2px)}64.167%{transform:translateX(686.9px)}66.25%{transform:translateX(701.7px)}68.333%{transform:translateX(716.4px)}70.417%{transform:translateX(731.1px)}72.5%{transform:translateX(745.8px)}74.583%{transform:translateX(760.6px)}76.667%{transform:translateX(775.3px)}78.75%{transform:translateX(790.0px)}100%{transform:translateX(790.0px)}}
+@keyframes ephyra-rounds-cursor-o{0%{opacity:1}78.75%{opacity:1}80.75%{opacity:0}100%{opacity:0}}
+@keyframes ephyra-rounds-data{0%{opacity:0}1%{opacity:1}95%{opacity:1}99%{opacity:0}100%{opacity:0}}
+@keyframes ephyra-rounds-ft{0%{transform:translate(260.0px,211.7px)}5.833%{transform:translate(274.7px,211.7px)}7.916%{transform:translate(289.4px,211.7px)}10%{transform:translate(304.2px,198.6px)}12.083%{transform:translate(318.9px,196.9px)}14.166%{transform:translate(333.6px,196.9px)}16.25%{transform:translate(348.3px,196.9px)}18.333%{transform:translate(363.1px,190.3px)}20.416%{transform:translate(377.8px,189.9px)}22.5%{transform:translate(392.5px,189.9px)}24.583%{transform:translate(407.2px,189.9px)}26.666%{transform:translate(421.9px,186.8px)}28.75%{transform:translate(436.7px,186.8px)}30.833%{transform:translate(451.4px,178.5px)}32.916%{transform:translate(466.1px,178.5px)}35%{transform:translate(480.8px,178.5px)}37.083%{transform:translate(495.6px,178.5px)}39.166%{transform:translate(510.3px,178.5px)}41.25%{transform:translate(525.0px,173.3px)}43.333%{transform:translate(539.7px,165.9px)}45.417%{transform:translate(554.4px,165.9px)}47.5%{transform:translate(569.2px,162.0px)}49.583%{transform:translate(583.9px,162.0px)}51.667%{transform:translate(598.6px,162.0px)}53.75%{transform:translate(613.3px,155.4px)}55.833%{transform:translate(628.1px,155.0px)}57.917%{transform:translate(642.8px,155.0px)}60%{transform:translate(657.5px,150.6px)}62.083%{transform:translate(672.2px,141.9px)}64.167%{transform:translate(686.9px,141.9px)}66.25%{transform:translate(701.7px,141.5px)}68.333%{transform:translate(716.4px,141.5px)}70.417%{transform:translate(731.1px,141.5px)}72.5%{transform:translate(745.8px,141.0px)}74.583%{transform:translate(760.6px,132.3px)}76.667%{transform:translate(775.3px,132.3px)}78.75%{transform:translate(790.0px,132.3px)}100%{transform:translate(790.0px,132.3px)}}
+@keyframes ephyra-rounds-ct{0%{transform:translate(260.0px,348.7px)}5.833%{transform:translate(274.7px,348.7px)}7.916%{transform:translate(289.4px,348.7px)}10%{transform:translate(304.2px,341.6px)}12.083%{transform:translate(318.9px,335.8px)}14.166%{transform:translate(333.6px,335.8px)}16.25%{transform:translate(348.3px,331.6px)}18.333%{transform:translate(363.1px,327.9px)}20.416%{transform:translate(377.8px,327.6px)}22.5%{transform:translate(392.5px,327.6px)}24.583%{transform:translate(407.2px,327.6px)}26.666%{transform:translate(421.9px,322.0px)}28.75%{transform:translate(436.7px,321.8px)}30.833%{transform:translate(451.4px,319.5px)}32.916%{transform:translate(466.1px,319.5px)}35%{transform:translate(480.8px,319.5px)}37.083%{transform:translate(495.6px,319.3px)}39.166%{transform:translate(510.3px,319.3px)}41.25%{transform:translate(525.0px,317.2px)}43.333%{transform:translate(539.7px,315.6px)}45.417%{transform:translate(554.4px,315.6px)}47.5%{transform:translate(569.2px,313.7px)}49.583%{transform:translate(583.9px,313.7px)}51.667%{transform:translate(598.6px,313.7px)}53.75%{transform:translate(613.3px,311.8px)}55.833%{transform:translate(628.1px,311.0px)}57.917%{transform:translate(642.8px,311.0px)}60%{transform:translate(657.5px,310.5px)}62.083%{transform:translate(672.2px,278.0px)}64.167%{transform:translate(686.9px,278.0px)}66.25%{transform:translate(701.7px,277.6px)}68.333%{transform:translate(716.4px,277.4px)}70.417%{transform:translate(731.1px,277.2px)}72.5%{transform:translate(745.8px,276.6px)}74.583%{transform:translate(760.6px,275.5px)}76.667%{transform:translate(775.3px,275.5px)}78.75%{transform:translate(790.0px,275.3px)}100%{transform:translate(790.0px,275.3px)}}
+@keyframes ephyra-rounds-ft0{0%{opacity:1}10%{opacity:1}10.5%{opacity:0}100%{opacity:0}}
+@keyframes ephyra-rounds-ft1{0%{opacity:0}10%{opacity:0}10.5%{opacity:1}12.083%{opacity:1}12.583%{opacity:0}100%{opacity:0}}
+@keyframes ephyra-rounds-ft2{0%{opacity:0}12.083%{opacity:0}12.583%{opacity:1}18.333%{opacity:1}18.833%{opacity:0}100%{opacity:0}}
+@keyframes ephyra-rounds-ft3{0%{opacity:0}18.333%{opacity:0}18.833%{opacity:1}20.416%{opacity:1}20.916%{opacity:0}100%{opacity:0}}
+@keyframes ephyra-rounds-ft4{0%{opacity:0}20.416%{opacity:0}20.916%{opacity:1}26.666%{opacity:1}27.166%{opacity:0}100%{opacity:0}}
+@keyframes ephyra-rounds-ft5{0%{opacity:0}26.666%{opacity:0}27.166%{opacity:1}30.833%{opacity:1}31.333%{opacity:0}100%{opacity:0}}
+@keyframes ephyra-rounds-ft6{0%{opacity:0}30.833%{opacity:0}31.333%{opacity:1}41.25%{opacity:1}41.75%{opacity:0}100%{opacity:0}}
+@keyframes ephyra-rounds-ft7{0%{opacity:0}41.25%{opacity:0}41.75%{opacity:1}43.333%{opacity:1}43.833%{opacity:0}100%{opacity:0}}
+@keyframes ephyra-rounds-ft8{0%{opacity:0}43.333%{opacity:0}43.833%{opacity:1}47.5%{opacity:1}48%{opacity:0}100%{opacity:0}}
+@keyframes ephyra-rounds-ft9{0%{opacity:0}47.5%{opacity:0}48%{opacity:1}53.75%{opacity:1}54.25%{opacity:0}100%{opacity:0}}
+@keyframes ephyra-rounds-ft10{0%{opacity:0}53.75%{opacity:0}54.25%{opacity:1}55.833%{opacity:1}56.333%{opacity:0}100%{opacity:0}}
+@keyframes ephyra-rounds-ft11{0%{opacity:0}55.833%{opacity:0}56.333%{opacity:1}60%{opacity:1}60.5%{opacity:0}100%{opacity:0}}
+@keyframes ephyra-rounds-ft12{0%{opacity:0}60%{opacity:0}60.5%{opacity:1}62.083%{opacity:1}62.583%{opacity:0}100%{opacity:0}}
+@keyframes ephyra-rounds-ft13{0%{opacity:0}62.083%{opacity:0}62.583%{opacity:1}66.25%{opacity:1}66.75%{opacity:0}100%{opacity:0}}
+@keyframes ephyra-rounds-ft14{0%{opacity:0}66.25%{opacity:0}66.75%{opacity:1}72.5%{opacity:1}73%{opacity:0}100%{opacity:0}}
+@keyframes ephyra-rounds-ft15{0%{opacity:0}72.5%{opacity:0}73%{opacity:1}74.583%{opacity:1}75.083%{opacity:0}100%{opacity:0}}
+@keyframes ephyra-rounds-ft16{0%{opacity:0}74.583%{opacity:0}75.083%{opacity:1}100%{opacity:1}}
+@keyframes ephyra-rounds-ct0{0%{opacity:1}10%{opacity:1}10.5%{opacity:0}100%{opacity:0}}
+@keyframes ephyra-rounds-ct1{0%{opacity:0}10%{opacity:0}10.5%{opacity:1}12.083%{opacity:1}12.583%{opacity:0}100%{opacity:0}}
+@keyframes ephyra-rounds-ct2{0%{opacity:0}12.083%{opacity:0}12.583%{opacity:1}16.25%{opacity:1}16.75%{opacity:0}100%{opacity:0}}
+@keyframes ephyra-rounds-ct3{0%{opacity:0}16.25%{opacity:0}16.75%{opacity:1}18.333%{opacity:1}18.833%{opacity:0}100%{opacity:0}}
+@keyframes ephyra-rounds-ct4{0%{opacity:0}18.333%{opacity:0}18.833%{opacity:1}20.416%{opacity:1}20.916%{opacity:0}100%{opacity:0}}
+@keyframes ephyra-rounds-ct5{0%{opacity:0}20.416%{opacity:0}20.916%{opacity:1}26.666%{opacity:1}27.166%{opacity:0}100%{opacity:0}}
+@keyframes ephyra-rounds-ct6{0%{opacity:0}26.666%{opacity:0}27.166%{opacity:1}28.75%{opacity:1}29.25%{opacity:0}100%{opacity:0}}
+@keyframes ephyra-rounds-ct7{0%{opacity:0}28.75%{opacity:0}29.25%{opacity:1}30.833%{opacity:1}31.333%{opacity:0}100%{opacity:0}}
+@keyframes ephyra-rounds-ct8{0%{opacity:0}30.833%{opacity:0}31.333%{opacity:1}37.083%{opacity:1}37.583%{opacity:0}100%{opacity:0}}
+@keyframes ephyra-rounds-ct9{0%{opacity:0}37.083%{opacity:0}37.583%{opacity:1}41.25%{opacity:1}41.75%{opacity:0}100%{opacity:0}}
+@keyframes ephyra-rounds-ct10{0%{opacity:0}41.25%{opacity:0}41.75%{opacity:1}43.333%{opacity:1}43.833%{opacity:0}100%{opacity:0}}
+@keyframes ephyra-rounds-ct11{0%{opacity:0}43.333%{opacity:0}43.833%{opacity:1}47.5%{opacity:1}48%{opacity:0}100%{opacity:0}}
+@keyframes ephyra-rounds-ct12{0%{opacity:0}47.5%{opacity:0}48%{opacity:1}53.75%{opacity:1}54.25%{opacity:0}100%{opacity:0}}
+@keyframes ephyra-rounds-ct13{0%{opacity:0}53.75%{opacity:0}54.25%{opacity:1}55.833%{opacity:1}56.333%{opacity:0}100%{opacity:0}}
+@keyframes ephyra-rounds-ct14{0%{opacity:0}55.833%{opacity:0}56.333%{opacity:1}60%{opacity:1}60.5%{opacity:0}100%{opacity:0}}
+@keyframes ephyra-rounds-ct15{0%{opacity:0}60%{opacity:0}60.5%{opacity:1}62.083%{opacity:1}62.583%{opacity:0}100%{opacity:0}}
+@keyframes ephyra-rounds-ct16{0%{opacity:0}62.083%{opacity:0}62.583%{opacity:1}66.25%{opacity:1}66.75%{opacity:0}100%{opacity:0}}
+@keyframes ephyra-rounds-ct17{0%{opacity:0}66.25%{opacity:0}66.75%{opacity:1}68.333%{opacity:1}68.833%{opacity:0}100%{opacity:0}}
+@keyframes ephyra-rounds-ct18{0%{opacity:0}68.333%{opacity:0}68.833%{opacity:1}70.417%{opacity:1}70.917%{opacity:0}100%{opacity:0}}
+@keyframes ephyra-rounds-ct19{0%{opacity:0}70.417%{opacity:0}70.917%{opacity:1}72.5%{opacity:1}73%{opacity:0}100%{opacity:0}}
+@keyframes ephyra-rounds-ct20{0%{opacity:0}72.5%{opacity:0}73%{opacity:1}74.583%{opacity:1}75.083%{opacity:0}100%{opacity:0}}
+@keyframes ephyra-rounds-ct21{0%{opacity:0}74.583%{opacity:0}75.083%{opacity:1}78.75%{opacity:1}79.25%{opacity:0}100%{opacity:0}}
+@keyframes ephyra-rounds-ct22{0%{opacity:0}78.75%{opacity:0}79.25%{opacity:1}100%{opacity:1}}
+@keyframes ephyra-rounds-cnt0{0%{opacity:1}10%{opacity:1}10.5%{opacity:0}100%{opacity:0}}
+@keyframes ephyra-rounds-cnt1{0%{opacity:0}10%{opacity:0}10.5%{opacity:1}12.083%{opacity:1}12.583%{opacity:0}100%{opacity:0}}
+@keyframes ephyra-rounds-cnt2{0%{opacity:0}12.083%{opacity:0}12.583%{opacity:1}14.166%{opacity:1}14.666%{opacity:0}100%{opacity:0}}
+@keyframes ephyra-rounds-cnt3{0%{opacity:0}14.166%{opacity:0}14.666%{opacity:1}18.333%{opacity:1}18.833%{opacity:0}100%{opacity:0}}
+@keyframes ephyra-rounds-cnt4{0%{opacity:0}18.333%{opacity:0}18.833%{opacity:1}22.5%{opacity:1}23%{opacity:0}100%{opacity:0}}
+@keyframes ephyra-rounds-cnt5{0%{opacity:0}22.5%{opacity:0}23%{opacity:1}28.75%{opacity:1}29.25%{opacity:0}100%{opacity:0}}
+@keyframes ephyra-rounds-cnt6{0%{opacity:0}28.75%{opacity:0}29.25%{opacity:1}30.833%{opacity:1}31.333%{opacity:0}100%{opacity:0}}
+@keyframes ephyra-rounds-cnt7{0%{opacity:0}30.833%{opacity:0}31.333%{opacity:1}41.25%{opacity:1}41.75%{opacity:0}100%{opacity:0}}
+@keyframes ephyra-rounds-cnt8{0%{opacity:0}41.25%{opacity:0}41.75%{opacity:1}43.333%{opacity:1}43.833%{opacity:0}100%{opacity:0}}
+@keyframes ephyra-rounds-cnt9{0%{opacity:0}43.333%{opacity:0}43.833%{opacity:1}49.583%{opacity:1}50.083%{opacity:0}100%{opacity:0}}
+@keyframes ephyra-rounds-cnt10{0%{opacity:0}49.583%{opacity:0}50.083%{opacity:1}68.333%{opacity:1}68.833%{opacity:0}100%{opacity:0}}
+@keyframes ephyra-rounds-cnt11{0%{opacity:0}68.333%{opacity:0}68.833%{opacity:1}70.417%{opacity:1}70.917%{opacity:0}100%{opacity:0}}
+@keyframes ephyra-rounds-cnt12{0%{opacity:0}70.417%{opacity:0}70.917%{opacity:1}72.5%{opacity:1}73%{opacity:0}100%{opacity:0}}
+@keyframes ephyra-rounds-cnt13{0%{opacity:0}72.5%{opacity:0}73%{opacity:1}76.667%{opacity:1}77.167%{opacity:0}100%{opacity:0}}
+@keyframes ephyra-rounds-cnt14{0%{opacity:0}76.667%{opacity:0}77.167%{opacity:1}100%{opacity:1}}
+@keyframes ephyra-rounds-rl1{0%{opacity:1}5.833%{opacity:1}6.333%{opacity:0}100%{opacity:0}}
+@keyframes ephyra-rounds-rl2{0%{opacity:0}5.833%{opacity:0}6.333%{opacity:1}7.916%{opacity:1}8.416%{opacity:0}100%{opacity:0}}
+@keyframes ephyra-rounds-rl3{0%{opacity:0}7.916%{opacity:0}8.416%{opacity:1}10%{opacity:1}10.5%{opacity:0}100%{opacity:0}}
+@keyframes ephyra-rounds-rl4{0%{opacity:0}10%{opacity:0}10.5%{opacity:1}12.083%{opacity:1}12.583%{opacity:0}100%{opacity:0}}
+@keyframes ephyra-rounds-rl5{0%{opacity:0}12.083%{opacity:0}12.583%{opacity:1}14.166%{opacity:1}14.666%{opacity:0}100%{opacity:0}}
+@keyframes ephyra-rounds-rl6{0%{opacity:0}14.166%{opacity:0}14.666%{opacity:1}16.25%{opacity:1}16.75%{opacity:0}100%{opacity:0}}
+@keyframes ephyra-rounds-rl7{0%{opacity:0}16.25%{opacity:0}16.75%{opacity:1}18.333%{opacity:1}18.833%{opacity:0}100%{opacity:0}}
+@keyframes ephyra-rounds-rl8{0%{opacity:0}18.333%{opacity:0}18.833%{opacity:1}20.416%{opacity:1}20.916%{opacity:0}100%{opacity:0}}
+@keyframes ephyra-rounds-rl9{0%{opacity:0}20.416%{opacity:0}20.916%{opacity:1}22.5%{opacity:1}23%{opacity:0}100%{opacity:0}}
+@keyframes ephyra-rounds-rl10{0%{opacity:0}22.5%{opacity:0}23%{opacity:1}24.583%{opacity:1}25.083%{opacity:0}100%{opacity:0}}
+@keyframes ephyra-rounds-rl11{0%{opacity:0}24.583%{opacity:0}25.083%{opacity:1}26.666%{opacity:1}27.166%{opacity:0}100%{opacity:0}}
+@keyframes ephyra-rounds-rl12{0%{opacity:0}26.666%{opacity:0}27.166%{opacity:1}28.75%{opacity:1}29.25%{opacity:0}100%{opacity:0}}
+@keyframes ephyra-rounds-rl13{0%{opacity:0}28.75%{opacity:0}29.25%{opacity:1}30.833%{opacity:1}31.333%{opacity:0}100%{opacity:0}}
+@keyframes ephyra-rounds-rl14{0%{opacity:0}30.833%{opacity:0}31.333%{opacity:1}32.916%{opacity:1}33.416%{opacity:0}100%{opacity:0}}
+@keyframes ephyra-rounds-rl15{0%{opacity:0}32.916%{opacity:0}33.416%{opacity:1}35%{opacity:1}35.5%{opacity:0}100%{opacity:0}}
+@keyframes ephyra-rounds-rl16{0%{opacity:0}35%{opacity:0}35.5%{opacity:1}37.083%{opacity:1}37.583%{opacity:0}100%{opacity:0}}
+@keyframes ephyra-rounds-rl17{0%{opacity:0}37.083%{opacity:0}37.583%{opacity:1}39.166%{opacity:1}39.666%{opacity:0}100%{opacity:0}}
+@keyframes ephyra-rounds-rl18{0%{opacity:0}39.166%{opacity:0}39.666%{opacity:1}41.25%{opacity:1}41.75%{opacity:0}100%{opacity:0}}
+@keyframes ephyra-rounds-rl19{0%{opacity:0}41.25%{opacity:0}41.75%{opacity:1}43.333%{opacity:1}43.833%{opacity:0}100%{opacity:0}}
+@keyframes ephyra-rounds-rl20{0%{opacity:0}43.333%{opacity:0}43.833%{opacity:1}45.417%{opacity:1}45.917%{opacity:0}100%{opacity:0}}
+@keyframes ephyra-rounds-rl21{0%{opacity:0}45.417%{opacity:0}45.917%{opacity:1}47.5%{opacity:1}48%{opacity:0}100%{opacity:0}}
+@keyframes ephyra-rounds-rl22{0%{opacity:0}47.5%{opacity:0}48%{opacity:1}49.583%{opacity:1}50.083%{opacity:0}100%{opacity:0}}
+@keyframes ephyra-rounds-rl23{0%{opacity:0}49.583%{opacity:0}50.083%{opacity:1}51.667%{opacity:1}52.167%{opacity:0}100%{opacity:0}}
+@keyframes ephyra-rounds-rl24{0%{opacity:0}51.667%{opacity:0}52.167%{opacity:1}53.75%{opacity:1}54.25%{opacity:0}100%{opacity:0}}
+@keyframes ephyra-rounds-rl25{0%{opacity:0}53.75%{opacity:0}54.25%{opacity:1}55.833%{opacity:1}56.333%{opacity:0}100%{opacity:0}}
+@keyframes ephyra-rounds-rl26{0%{opacity:0}55.833%{opacity:0}56.333%{opacity:1}57.917%{opacity:1}58.417%{opacity:0}100%{opacity:0}}
+@keyframes ephyra-rounds-rl27{0%{opacity:0}57.917%{opacity:0}58.417%{opacity:1}60%{opacity:1}60.5%{opacity:0}100%{opacity:0}}
+@keyframes ephyra-rounds-rl28{0%{opacity:0}60%{opacity:0}60.5%{opacity:1}62.083%{opacity:1}62.583%{opacity:0}100%{opacity:0}}
+@keyframes ephyra-rounds-rl29{0%{opacity:0}62.083%{opacity:0}62.583%{opacity:1}64.167%{opacity:1}64.667%{opacity:0}100%{opacity:0}}
+@keyframes ephyra-rounds-rl30{0%{opacity:0}64.167%{opacity:0}64.667%{opacity:1}66.25%{opacity:1}66.75%{opacity:0}100%{opacity:0}}
+@keyframes ephyra-rounds-rl31{0%{opacity:0}66.25%{opacity:0}66.75%{opacity:1}68.333%{opacity:1}68.833%{opacity:0}100%{opacity:0}}
+@keyframes ephyra-rounds-rl32{0%{opacity:0}68.333%{opacity:0}68.833%{opacity:1}70.417%{opacity:1}70.917%{opacity:0}100%{opacity:0}}
+@keyframes ephyra-rounds-rl33{0%{opacity:0}70.417%{opacity:0}70.917%{opacity:1}72.5%{opacity:1}73%{opacity:0}100%{opacity:0}}
+@keyframes ephyra-rounds-rl34{0%{opacity:0}72.5%{opacity:0}73%{opacity:1}74.583%{opacity:1}75.083%{opacity:0}100%{opacity:0}}
+@keyframes ephyra-rounds-rl35{0%{opacity:0}74.583%{opacity:0}75.083%{opacity:1}76.667%{opacity:1}77.167%{opacity:0}100%{opacity:0}}
+@keyframes ephyra-rounds-rl36{0%{opacity:0}76.667%{opacity:0}77.167%{opacity:1}78.75%{opacity:1}79.25%{opacity:0}100%{opacity:0}}
+@keyframes ephyra-rounds-rl37{0%{opacity:0}78.75%{opacity:0}79.25%{opacity:1}100%{opacity:1}}
+@keyframes ephyra-rounds-bug0{0%{opacity:0}10%{opacity:0}10.5%{opacity:1}100%{opacity:1}}
+@keyframes ephyra-rounds-bug1{0%{opacity:0}12.083%{opacity:0}12.583%{opacity:1}100%{opacity:1}}
+@keyframes ephyra-rounds-bug2{0%{opacity:0}12.083%{opacity:0}12.583%{opacity:1}100%{opacity:1}}
+@keyframes ephyra-rounds-bug3{0%{opacity:0}14.166%{opacity:0}14.666%{opacity:1}100%{opacity:1}}
+@keyframes ephyra-rounds-bug4{0%{opacity:0}14.166%{opacity:0}14.666%{opacity:1}100%{opacity:1}}
+@keyframes ephyra-rounds-bug5{0%{opacity:0}14.166%{opacity:0}14.666%{opacity:1}100%{opacity:1}}
+@keyframes ephyra-rounds-bug6{0%{opacity:0}14.166%{opacity:0}14.666%{opacity:1}100%{opacity:1}}
+@keyframes ephyra-rounds-bug7{0%{opacity:0}18.333%{opacity:0}18.833%{opacity:1}100%{opacity:1}}
+@keyframes ephyra-rounds-bug8{0%{opacity:0}18.333%{opacity:0}18.833%{opacity:1}100%{opacity:1}}
+@keyframes ephyra-rounds-bug9{0%{opacity:0}18.333%{opacity:0}18.833%{opacity:1}100%{opacity:1}}
+@keyframes ephyra-rounds-bug10{0%{opacity:0}22.5%{opacity:0}23%{opacity:1}100%{opacity:1}}
+@keyframes ephyra-rounds-bug11{0%{opacity:0}28.75%{opacity:0}29.25%{opacity:1}100%{opacity:1}}
+@keyframes ephyra-rounds-bug12{0%{opacity:0}28.75%{opacity:0}29.25%{opacity:1}100%{opacity:1}}
+@keyframes ephyra-rounds-bug13{0%{opacity:0}30.833%{opacity:0}31.333%{opacity:1}100%{opacity:1}}
+@keyframes ephyra-rounds-bug14{0%{opacity:0}41.25%{opacity:0}41.75%{opacity:1}100%{opacity:1}}
+@keyframes ephyra-rounds-bug15{0%{opacity:0}41.25%{opacity:0}41.75%{opacity:1}100%{opacity:1}}
+@keyframes ephyra-rounds-bug16{0%{opacity:0}43.333%{opacity:0}43.833%{opacity:1}100%{opacity:1}}
+@keyframes ephyra-rounds-bug17{0%{opacity:0}49.583%{opacity:0}50.083%{opacity:1}100%{opacity:1}}
+@keyframes ephyra-rounds-bug18{0%{opacity:0}49.583%{opacity:0}50.083%{opacity:1}100%{opacity:1}}
+@keyframes ephyra-rounds-bug19{0%{opacity:0}49.583%{opacity:0}50.083%{opacity:1}100%{opacity:1}}
+@keyframes ephyra-rounds-bug20{0%{opacity:0}68.333%{opacity:0}68.833%{opacity:1}100%{opacity:1}}
+@keyframes ephyra-rounds-bug21{0%{opacity:0}70.417%{opacity:0}70.917%{opacity:1}100%{opacity:1}}
+@keyframes ephyra-rounds-bug22{0%{opacity:0}72.5%{opacity:0}73%{opacity:1}100%{opacity:1}}
+@keyframes ephyra-rounds-bug23{0%{opacity:0}72.5%{opacity:0}73%{opacity:1}100%{opacity:1}}
+@keyframes ephyra-rounds-bug24{0%{opacity:0}76.667%{opacity:0}77.167%{opacity:1}100%{opacity:1}}
+@keyframes ephyra-rounds-bug25{0%{opacity:0}76.667%{opacity:0}77.167%{opacity:1}100%{opacity:1}}
+@keyframes ephyra-rounds-tlpmark{0%{opacity:0}18.333%{opacity:0}18.833%{opacity:1}100%{opacity:1}}
+@keyframes ephyra-rounds-ftsmark{0%{opacity:0}62.083%{opacity:0}62.583%{opacity:1}100%{opacity:1}}
+@media (prefers-reduced-motion:reduce){#ephyra-rounds *{animation:none!important}}
+#ephyra-rounds .ephyra-rounds-t.ephyra-rounds-ttl, #ephyra-rounds .ephyra-rounds-t[style*="font-weight:700"]{font-family:NationalWeb,'National 2',Roboto,'Helvetica Neue',Helvetica,Arial,sans-serif}
+</style>
+<rect width="862" height="580" fill="#f1f1f1"/>
+<text class="ephyra-rounds-t ephyra-rounds-ttl" x="38" y="64" fill="#000000">Ephyra reached more of SQLite each round</text>
+<g id="ephyra-rounds-data">
+<path d="M260.0,220 L260.0,211.7 L274.7,211.7 L289.4,211.7 L304.2,198.6 L318.9,196.9 L333.6,196.9 L348.3,196.9 L363.1,190.3 L377.8,189.9 L392.5,189.9 L407.2,189.9 L421.9,186.8 L436.7,186.8 L451.4,178.5 L466.1,178.5 L480.8,178.5 L495.6,178.5 L510.3,178.5 L525.0,173.3 L539.7,165.9 L554.4,165.9 L569.2,162.0 L583.9,162.0 L598.6,162.0 L613.3,155.4 L628.1,155.0 L642.8,155.0 L657.5,150.6 L672.2,141.9 L686.9,141.9 L701.7,141.5 L716.4,141.5 L731.1,141.5 L745.8,141.0 L760.6,132.3 L775.3,132.3 L790.0,132.3 L790.0,220 Z" fill="#e3d2ff"/>
+<path d="M260.0,211.7 L274.7,211.7 L289.4,211.7 L304.2,198.6 L318.9,196.9 L333.6,196.9 L348.3,196.9 L363.1,190.3 L377.8,189.9 L392.5,189.9 L407.2,189.9 L421.9,186.8 L436.7,186.8 L451.4,178.5 L466.1,178.5 L480.8,178.5 L495.6,178.5 L510.3,178.5 L525.0,173.3 L539.7,165.9 L554.4,165.9 L569.2,162.0 L583.9,162.0 L598.6,162.0 L613.3,155.4 L628.1,155.0 L642.8,155.0 L657.5,150.6 L672.2,141.9 L686.9,141.9 L701.7,141.5 L716.4,141.5 L731.1,141.5 L745.8,141.0 L760.6,132.3 L775.3,132.3 L790.0,132.3" fill="none" stroke="#4300b0" stroke-width="2"/>
+<path d="M260.0,360 L260.0,348.7 L274.7,348.7 L289.4,348.7 L304.2,341.6 L318.9,335.8 L333.6,335.8 L348.3,331.6 L363.1,327.9 L377.8,327.6 L392.5,327.6 L407.2,327.6 L421.9,322.0 L436.7,321.8 L451.4,319.5 L466.1,319.5 L480.8,319.5 L495.6,319.3 L510.3,319.3 L525.0,317.2 L539.7,315.6 L554.4,315.6 L569.2,313.7 L583.9,313.7 L598.6,313.7 L613.3,311.8 L628.1,311.0 L642.8,311.0 L657.5,310.5 L672.2,278.0 L686.9,278.0 L701.7,277.6 L716.4,277.4 L731.1,277.2 L745.8,276.6 L760.6,275.5 L775.3,275.5 L790.0,275.3 L790.0,360 Z" fill="#d4f3ff"/>
+<path d="M260.0,348.7 L274.7,348.7 L289.4,348.7 L304.2,341.6 L318.9,335.8 L333.6,335.8 L348.3,331.6 L363.1,327.9 L377.8,327.6 L392.5,327.6 L407.2,327.6 L421.9,322.0 L436.7,321.8 L451.4,319.5 L466.1,319.5 L480.8,319.5 L495.6,319.3 L510.3,319.3 L525.0,317.2 L539.7,315.6 L554.4,315.6 L569.2,313.7 L583.9,313.7 L598.6,313.7 L613.3,311.8 L628.1,311.0 L642.8,311.0 L657.5,310.5 L672.2,278.0 L686.9,278.0 L701.7,277.6 L716.4,277.4 L731.1,277.2 L745.8,276.6 L760.6,275.5 L775.3,275.5 L790.0,275.3" fill="none" stroke="#008dca" stroke-width="2"/>
+<rect id="ephyra-rounds-cover" x="0" y="118" width="862" height="248" fill="#f1f1f1" transform="translate(790.0 0)"/>
+<g id="ephyra-rounds-ftsmark">
+<line x1="672.2" y1="228" x2="672.2" y2="372" stroke="#3a414a" stroke-width="1" stroke-dasharray="3 3"/>
+<text class="ephyra-rounds-m" x="666.2" y="250" fill="#000000" text-anchor="end" style="font-size:13px">FTS5, R-Tree,</text>
+<text class="ephyra-rounds-m" x="666.2" y="266" fill="#000000" text-anchor="end" style="font-size:13px">Geopoly added</text>
+</g>
+<circle id="ephyra-rounds-bug0" cx="304.2" cy="472" r="5.5" fill="#ffd1e4" stroke="#e60061" stroke-width="1.5"/>
+<circle id="ephyra-rounds-bug1" cx="318.9" cy="472" r="5.5" fill="#ffd1e4" stroke="#e60061" stroke-width="1.5"/>
+<circle id="ephyra-rounds-bug2" cx="318.9" cy="458" r="5.5" fill="#ffd1e4" stroke="#e60061" stroke-width="1.5"/>
+<circle id="ephyra-rounds-bug3" cx="333.6" cy="472" r="5.5" fill="#ffd1e4" stroke="#e60061" stroke-width="1.5"/>
+<circle id="ephyra-rounds-bug4" cx="333.6" cy="458" r="5.5" fill="#ffd1e4" stroke="#e60061" stroke-width="1.5"/>
+<circle id="ephyra-rounds-bug5" cx="333.6" cy="444" r="5.5" fill="#ffd1e4" stroke="#e60061" stroke-width="1.5"/>
+<circle id="ephyra-rounds-bug6" cx="333.6" cy="430" r="5.5" fill="#ffd1e4" stroke="#e60061" stroke-width="1.5"/>
+<circle id="ephyra-rounds-bug7" cx="363.1" cy="472" r="5.5" fill="#ffd1e4" stroke="#e60061" stroke-width="1.5"/>
+<circle id="ephyra-rounds-bug8" cx="363.1" cy="458" r="5.5" fill="#ffd1e4" stroke="#e60061" stroke-width="1.5"/>
+<circle id="ephyra-rounds-bug9" cx="363.1" cy="444" r="5.5" fill="#ffd1e4" stroke="#e60061" stroke-width="1.5"/>
+<circle id="ephyra-rounds-bug10" cx="392.5" cy="472" r="5.5" fill="#ffd1e4" stroke="#e60061" stroke-width="1.5"/>
+<circle id="ephyra-rounds-bug11" cx="436.7" cy="472" r="5.5" fill="#ffd1e4" stroke="#e60061" stroke-width="1.5"/>
+<circle id="ephyra-rounds-bug12" cx="436.7" cy="458" r="5.5" fill="#ffd1e4" stroke="#e60061" stroke-width="1.5"/>
+<circle id="ephyra-rounds-bug13" cx="451.4" cy="472" r="5.5" fill="#ffd1e4" stroke="#e60061" stroke-width="1.5"/>
+<circle id="ephyra-rounds-bug14" cx="525.0" cy="472" r="5.5" fill="#ffd1e4" stroke="#e60061" stroke-width="1.5"/>
+<circle id="ephyra-rounds-bug15" cx="525.0" cy="458" r="5.5" fill="#ffd1e4" stroke="#e60061" stroke-width="1.5"/>
+<circle id="ephyra-rounds-bug16" cx="539.7" cy="472" r="5.5" fill="#ffd1e4" stroke="#e60061" stroke-width="1.5"/>
+<circle id="ephyra-rounds-bug17" cx="583.9" cy="472" r="5.5" fill="#ffd1e4" stroke="#e60061" stroke-width="1.5"/>
+<circle id="ephyra-rounds-bug18" cx="583.9" cy="458" r="5.5" fill="#ffd1e4" stroke="#e60061" stroke-width="1.5"/>
+<circle id="ephyra-rounds-bug19" cx="583.9" cy="444" r="5.5" fill="#ffd1e4" stroke="#e60061" stroke-width="1.5"/>
+<circle id="ephyra-rounds-bug20" cx="716.4" cy="472" r="5.5" fill="#ffd1e4" stroke="#e60061" stroke-width="1.5"/>
+<circle id="ephyra-rounds-bug21" cx="731.1" cy="472" r="5.5" fill="#ffd1e4" stroke="#e60061" stroke-width="1.5"/>
+<circle id="ephyra-rounds-bug22" cx="745.8" cy="472" r="5.5" fill="#ffd1e4" stroke="#e60061" stroke-width="1.5"/>
+<circle id="ephyra-rounds-bug23" cx="745.8" cy="458" r="5.5" fill="#ffd1e4" stroke="#e60061" stroke-width="1.5"/>
+<circle id="ephyra-rounds-bug24" cx="775.3" cy="472" r="5.5" fill="#ffd1e4" stroke="#e60061" stroke-width="1.5"/>
+<circle id="ephyra-rounds-bug25" cx="775.3" cy="458" r="5.5" fill="#ffd1e4" stroke="#e60061" stroke-width="1.5"/>
+<g id="ephyra-rounds-tlpmark">
+<circle cx="363.1" cy="444" r="5.5" fill="#e60061"/>
+<line x1="363.1" y1="436" x2="363.1" y2="418" stroke="#3a414a" stroke-width="1"/>
+<text class="ephyra-rounds-m" x="357.1" y="412" fill="#000000" style="font-size:14px">sum(b ORDER BY a)</text>
+</g>
+<text id="ephyra-rounds-cnt0" class="ephyra-rounds-t" x="820" y="478" fill="#000000" style="font-size:16px;font-weight:700">0</text>
+<text id="ephyra-rounds-cnt1" class="ephyra-rounds-t" x="820" y="478" fill="#000000" style="font-size:16px;font-weight:700">1</text>
+<text id="ephyra-rounds-cnt2" class="ephyra-rounds-t" x="820" y="478" fill="#000000" style="font-size:16px;font-weight:700">3</text>
+<text id="ephyra-rounds-cnt3" class="ephyra-rounds-t" x="820" y="478" fill="#000000" style="font-size:16px;font-weight:700">7</text>
+<text id="ephyra-rounds-cnt4" class="ephyra-rounds-t" x="820" y="478" fill="#000000" style="font-size:16px;font-weight:700">10</text>
+<text id="ephyra-rounds-cnt5" class="ephyra-rounds-t" x="820" y="478" fill="#000000" style="font-size:16px;font-weight:700">11</text>
+<text id="ephyra-rounds-cnt6" class="ephyra-rounds-t" x="820" y="478" fill="#000000" style="font-size:16px;font-weight:700">13</text>
+<text id="ephyra-rounds-cnt7" class="ephyra-rounds-t" x="820" y="478" fill="#000000" style="font-size:16px;font-weight:700">14</text>
+<text id="ephyra-rounds-cnt8" class="ephyra-rounds-t" x="820" y="478" fill="#000000" style="font-size:16px;font-weight:700">16</text>
+<text id="ephyra-rounds-cnt9" class="ephyra-rounds-t" x="820" y="478" fill="#000000" style="font-size:16px;font-weight:700">17</text>
+<text id="ephyra-rounds-cnt10" class="ephyra-rounds-t" x="820" y="478" fill="#000000" style="font-size:16px;font-weight:700">20</text>
+<text id="ephyra-rounds-cnt11" class="ephyra-rounds-t" x="820" y="478" fill="#000000" style="font-size:16px;font-weight:700">21</text>
+<text id="ephyra-rounds-cnt12" class="ephyra-rounds-t" x="820" y="478" fill="#000000" style="font-size:16px;font-weight:700">22</text>
+<text id="ephyra-rounds-cnt13" class="ephyra-rounds-t" x="820" y="478" fill="#000000" style="font-size:16px;font-weight:700">24</text>
+<text id="ephyra-rounds-cnt14" class="ephyra-rounds-t" x="820" y="478" fill="#000000" style="font-size:16px;font-weight:700">26</text>
+<g id="ephyra-rounds-ft" transform="translate(790.0 132.3)">
+<circle cx="0" cy="0" r="4" fill="#4300b0"/>
+<text id="ephyra-rounds-ft0" class="ephyra-rounds-t" x="10" y="-9" fill="#000000" style="font-size:16px;font-weight:700">79</text>
+<text id="ephyra-rounds-ft1" class="ephyra-rounds-t" x="10" y="-9" fill="#000000" style="font-size:16px;font-weight:700">109</text>
+<text id="ephyra-rounds-ft2" class="ephyra-rounds-t" x="10" y="-9" fill="#000000" style="font-size:16px;font-weight:700">113</text>
+<text id="ephyra-rounds-ft3" class="ephyra-rounds-t" x="10" y="-9" fill="#000000" style="font-size:16px;font-weight:700">128</text>
+<text id="ephyra-rounds-ft4" class="ephyra-rounds-t" x="10" y="-9" fill="#000000" style="font-size:16px;font-weight:700">129</text>
+<text id="ephyra-rounds-ft5" class="ephyra-rounds-t" x="10" y="-9" fill="#000000" style="font-size:16px;font-weight:700">136</text>
+<text id="ephyra-rounds-ft6" class="ephyra-rounds-t" x="10" y="-9" fill="#000000" style="font-size:16px;font-weight:700">155</text>
+<text id="ephyra-rounds-ft7" class="ephyra-rounds-t" x="10" y="-9" fill="#000000" style="font-size:16px;font-weight:700">167</text>
+<text id="ephyra-rounds-ft8" class="ephyra-rounds-t" x="10" y="-9" fill="#000000" style="font-size:16px;font-weight:700">184</text>
+<text id="ephyra-rounds-ft9" class="ephyra-rounds-t" x="10" y="-9" fill="#000000" style="font-size:16px;font-weight:700">193</text>
+<text id="ephyra-rounds-ft10" class="ephyra-rounds-t" x="10" y="-9" fill="#000000" style="font-size:16px;font-weight:700">208</text>
+<text id="ephyra-rounds-ft11" class="ephyra-rounds-t" x="10" y="-9" fill="#000000" style="font-size:16px;font-weight:700">209</text>
+<text id="ephyra-rounds-ft12" class="ephyra-rounds-t" x="10" y="-9" fill="#000000" style="font-size:16px;font-weight:700">219</text>
+<text id="ephyra-rounds-ft13" class="ephyra-rounds-t" x="10" y="-9" fill="#000000" style="font-size:16px;font-weight:700">239</text>
+<text id="ephyra-rounds-ft14" class="ephyra-rounds-t" x="10" y="-9" fill="#000000" style="font-size:16px;font-weight:700">240</text>
+<text id="ephyra-rounds-ft15" class="ephyra-rounds-t" x="10" y="-9" fill="#000000" style="font-size:16px;font-weight:700">241</text>
+<text id="ephyra-rounds-ft16" class="ephyra-rounds-t" x="10" y="-9" fill="#000000" style="font-size:16px;font-weight:700">261</text>
+</g>
+<g id="ephyra-rounds-ct" transform="translate(790.0 275.3)">
+<circle cx="0" cy="0" r="4" fill="#008dca"/>
+<text id="ephyra-rounds-ct0" class="ephyra-rounds-t" x="10" y="-9" fill="#000000" style="font-size:16px;font-weight:700">35.9%</text>
+<text id="ephyra-rounds-ct1" class="ephyra-rounds-t" x="10" y="-9" fill="#000000" style="font-size:16px;font-weight:700">39.6%</text>
+<text id="ephyra-rounds-ct2" class="ephyra-rounds-t" x="10" y="-9" fill="#000000" style="font-size:16px;font-weight:700">42.6%</text>
+<text id="ephyra-rounds-ct3" class="ephyra-rounds-t" x="10" y="-9" fill="#000000" style="font-size:16px;font-weight:700">44.8%</text>
+<text id="ephyra-rounds-ct4" class="ephyra-rounds-t" x="10" y="-9" fill="#000000" style="font-size:16px;font-weight:700">46.7%</text>
+<text id="ephyra-rounds-ct5" class="ephyra-rounds-t" x="10" y="-9" fill="#000000" style="font-size:16px;font-weight:700">46.9%</text>
+<text id="ephyra-rounds-ct6" class="ephyra-rounds-t" x="10" y="-9" fill="#000000" style="font-size:16px;font-weight:700">49.8%</text>
+<text id="ephyra-rounds-ct7" class="ephyra-rounds-t" x="10" y="-9" fill="#000000" style="font-size:16px;font-weight:700">49.9%</text>
+<text id="ephyra-rounds-ct8" class="ephyra-rounds-t" x="10" y="-9" fill="#000000" style="font-size:16px;font-weight:700">51.1%</text>
+<text id="ephyra-rounds-ct9" class="ephyra-rounds-t" x="10" y="-9" fill="#000000" style="font-size:16px;font-weight:700">51.2%</text>
+<text id="ephyra-rounds-ct10" class="ephyra-rounds-t" x="10" y="-9" fill="#000000" style="font-size:16px;font-weight:700">52.3%</text>
+<text id="ephyra-rounds-ct11" class="ephyra-rounds-t" x="10" y="-9" fill="#000000" style="font-size:16px;font-weight:700">53.1%</text>
+<text id="ephyra-rounds-ct12" class="ephyra-rounds-t" x="10" y="-9" fill="#000000" style="font-size:16px;font-weight:700">54.1%</text>
+<text id="ephyra-rounds-ct13" class="ephyra-rounds-t" x="10" y="-9" fill="#000000" style="font-size:16px;font-weight:700">55.1%</text>
+<text id="ephyra-rounds-ct14" class="ephyra-rounds-t" x="10" y="-9" fill="#000000" style="font-size:16px;font-weight:700">55.5%</text>
+<text id="ephyra-rounds-ct15" class="ephyra-rounds-t" x="10" y="-9" fill="#000000" style="font-size:16px;font-weight:700">55.8%</text>
+<text id="ephyra-rounds-ct16" class="ephyra-rounds-t" x="10" y="-9" fill="#000000" style="font-size:16px;font-weight:700">72.7%</text>
+<text id="ephyra-rounds-ct17" class="ephyra-rounds-t" x="10" y="-9" fill="#000000" style="font-size:16px;font-weight:700">72.9%</text>
+<text id="ephyra-rounds-ct18" class="ephyra-rounds-t" x="10" y="-9" fill="#000000" style="font-size:16px;font-weight:700">73.0%</text>
+<text id="ephyra-rounds-ct19" class="ephyra-rounds-t" x="10" y="-9" fill="#000000" style="font-size:16px;font-weight:700">73.1%</text>
+<text id="ephyra-rounds-ct20" class="ephyra-rounds-t" x="10" y="-9" fill="#000000" style="font-size:16px;font-weight:700">73.4%</text>
+<text id="ephyra-rounds-ct21" class="ephyra-rounds-t" x="10" y="-9" fill="#000000" style="font-size:16px;font-weight:700">74.0%</text>
+<text id="ephyra-rounds-ct22" class="ephyra-rounds-t" x="10" y="-9" fill="#000000" style="font-size:16px;font-weight:700">74.1%</text>
+</g>
+<text id="ephyra-rounds-rl1" class="ephyra-rounds-m" x="810" y="503" fill="#000000" style="font-size:13px;font-weight:700">1/37</text>
+<text id="ephyra-rounds-rl2" class="ephyra-rounds-m" x="810" y="503" fill="#000000" style="font-size:13px;font-weight:700">2/37</text>
+<text id="ephyra-rounds-rl3" class="ephyra-rounds-m" x="810" y="503" fill="#000000" style="font-size:13px;font-weight:700">3/37</text>
+<text id="ephyra-rounds-rl4" class="ephyra-rounds-m" x="810" y="503" fill="#000000" style="font-size:13px;font-weight:700">4/37</text>
+<text id="ephyra-rounds-rl5" class="ephyra-rounds-m" x="810" y="503" fill="#000000" style="font-size:13px;font-weight:700">5/37</text>
+<text id="ephyra-rounds-rl6" class="ephyra-rounds-m" x="810" y="503" fill="#000000" style="font-size:13px;font-weight:700">6/37</text>
+<text id="ephyra-rounds-rl7" class="ephyra-rounds-m" x="810" y="503" fill="#000000" style="font-size:13px;font-weight:700">7/37</text>
+<text id="ephyra-rounds-rl8" class="ephyra-rounds-m" x="810" y="503" fill="#000000" style="font-size:13px;font-weight:700">8/37</text>
+<text id="ephyra-rounds-rl9" class="ephyra-rounds-m" x="810" y="503" fill="#000000" style="font-size:13px;font-weight:700">9/37</text>
+<text id="ephyra-rounds-rl10" class="ephyra-rounds-m" x="810" y="503" fill="#000000" style="font-size:13px;font-weight:700">10/37</text>
+<text id="ephyra-rounds-rl11" class="ephyra-rounds-m" x="810" y="503" fill="#000000" style="font-size:13px;font-weight:700">11/37</text>
+<text id="ephyra-rounds-rl12" class="ephyra-rounds-m" x="810" y="503" fill="#000000" style="font-size:13px;font-weight:700">12/37</text>
+<text id="ephyra-rounds-rl13" class="ephyra-rounds-m" x="810" y="503" fill="#000000" style="font-size:13px;font-weight:700">13/37</text>
+<text id="ephyra-rounds-rl14" class="ephyra-rounds-m" x="810" y="503" fill="#000000" style="font-size:13px;font-weight:700">14/37</text>
+<text id="ephyra-rounds-rl15" class="ephyra-rounds-m" x="810" y="503" fill="#000000" style="font-size:13px;font-weight:700">15/37</text>
+<text id="ephyra-rounds-rl16" class="ephyra-rounds-m" x="810" y="503" fill="#000000" style="font-size:13px;font-weight:700">16/37</text>
+<text id="ephyra-rounds-rl17" class="ephyra-rounds-m" x="810" y="503" fill="#000000" style="font-size:13px;font-weight:700">17/37</text>
+<text id="ephyra-rounds-rl18" class="ephyra-rounds-m" x="810" y="503" fill="#000000" style="font-size:13px;font-weight:700">18/37</text>
+<text id="ephyra-rounds-rl19" class="ephyra-rounds-m" x="810" y="503" fill="#000000" style="font-size:13px;font-weight:700">19/37</text>
+<text id="ephyra-rounds-rl20" class="ephyra-rounds-m" x="810" y="503" fill="#000000" style="font-size:13px;font-weight:700">20/37</text>
+<text id="ephyra-rounds-rl21" class="ephyra-rounds-m" x="810" y="503" fill="#000000" style="font-size:13px;font-weight:700">21/37</text>
+<text id="ephyra-rounds-rl22" class="ephyra-rounds-m" x="810" y="503" fill="#000000" style="font-size:13px;font-weight:700">22/37</text>
+<text id="ephyra-rounds-rl23" class="ephyra-rounds-m" x="810" y="503" fill="#000000" style="font-size:13px;font-weight:700">23/37</text>
+<text id="ephyra-rounds-rl24" class="ephyra-rounds-m" x="810" y="503" fill="#000000" style="font-size:13px;font-weight:700">24/37</text>
+<text id="ephyra-rounds-rl25" class="ephyra-rounds-m" x="810" y="503" fill="#000000" style="font-size:13px;font-weight:700">25/37</text>
+<text id="ephyra-rounds-rl26" class="ephyra-rounds-m" x="810" y="503" fill="#000000" style="font-size:13px;font-weight:700">26/37</text>
+<text id="ephyra-rounds-rl27" class="ephyra-rounds-m" x="810" y="503" fill="#000000" style="font-size:13px;font-weight:700">27/37</text>
+<text id="ephyra-rounds-rl28" class="ephyra-rounds-m" x="810" y="503" fill="#000000" style="font-size:13px;font-weight:700">28/37</text>
+<text id="ephyra-rounds-rl29" class="ephyra-rounds-m" x="810" y="503" fill="#000000" style="font-size:13px;font-weight:700">29/37</text>
+<text id="ephyra-rounds-rl30" class="ephyra-rounds-m" x="810" y="503" fill="#000000" style="font-size:13px;font-weight:700">30/37</text>
+<text id="ephyra-rounds-rl31" class="ephyra-rounds-m" x="810" y="503" fill="#000000" style="font-size:13px;font-weight:700">31/37</text>
+<text id="ephyra-rounds-rl32" class="ephyra-rounds-m" x="810" y="503" fill="#000000" style="font-size:13px;font-weight:700">32/37</text>
+<text id="ephyra-rounds-rl33" class="ephyra-rounds-m" x="810" y="503" fill="#000000" style="font-size:13px;font-weight:700">33/37</text>
+<text id="ephyra-rounds-rl34" class="ephyra-rounds-m" x="810" y="503" fill="#000000" style="font-size:13px;font-weight:700">34/37</text>
+<text id="ephyra-rounds-rl35" class="ephyra-rounds-m" x="810" y="503" fill="#000000" style="font-size:13px;font-weight:700">35/37</text>
+<text id="ephyra-rounds-rl36" class="ephyra-rounds-m" x="810" y="503" fill="#000000" style="font-size:13px;font-weight:700">36/37</text>
+<text id="ephyra-rounds-rl37" class="ephyra-rounds-m" x="810" y="503" fill="#000000" style="font-size:13px;font-weight:700">37/37</text>
+</g>
+<line x1="260" y1="220.5" x2="810" y2="220.5" stroke="#000000" stroke-width="1"/>
+<line x1="260" y1="360.5" x2="810" y2="360.5" stroke="#000000" stroke-width="1"/>
+<line x1="260" y1="480.5" x2="810" y2="480.5" stroke="#000000" stroke-width="1"/>
+<line id="ephyra-rounds-cursor" x1="0" y1="110" x2="0" y2="480" stroke="#3a414a" stroke-opacity="0.5" stroke-dasharray="4 4" opacity="0" transform="translate(790.0 0)"/>
+<text class="ephyra-rounds-t" x="38" y="133" fill="#000000" style="font-size:17px;font-weight:700">SQL features in use</text>
+<text class="ephyra-rounds-t" x="38" y="153" fill="#3c3c3c" style="font-size:14px">so far, across all generated cases</text>
+<text class="ephyra-rounds-t" x="38" y="273" fill="#000000" style="font-size:17px;font-weight:700">Coverage reached</text>
+<text class="ephyra-rounds-t" x="38" y="293" fill="#3c3c3c" style="font-size:14px">of SQLite&#8217;s instrumented counters</text>
+<text class="ephyra-rounds-t" x="38" y="413" fill="#000000" style="font-size:17px;font-weight:700">Bugs found</text>
+<text class="ephyra-rounds-t" x="38" y="433" fill="#3c3c3c" style="font-size:14px">one dot per bug, at the round found</text>
+<text class="ephyra-rounds-m" x="248" y="503" fill="#000000" text-anchor="end" style="font-size:13px">ROUND</text>
+<line x1="260.0" y1="480" x2="260.0" y2="485" stroke="#000000"/><text class="ephyra-rounds-m" x="260.0" y="503" fill="#000000" text-anchor="middle" style="font-size:13px">1</text>
+<line x1="304.2" y1="480" x2="304.2" y2="485" stroke="#000000"/><text class="ephyra-rounds-m" x="304.2" y="503" fill="#000000" text-anchor="middle" style="font-size:13px">4</text>
+<line x1="363.1" y1="480" x2="363.1" y2="485" stroke="#000000"/><text class="ephyra-rounds-m" x="363.1" y="503" fill="#000000" text-anchor="middle" style="font-size:13px">8</text>
+<line x1="421.9" y1="480" x2="421.9" y2="485" stroke="#000000"/><text class="ephyra-rounds-m" x="421.9" y="503" fill="#000000" text-anchor="middle" style="font-size:13px">12</text>
+<line x1="480.8" y1="480" x2="480.8" y2="485" stroke="#000000"/><text class="ephyra-rounds-m" x="480.8" y="503" fill="#000000" text-anchor="middle" style="font-size:13px">16</text>
+<line x1="539.7" y1="480" x2="539.7" y2="485" stroke="#000000"/><text class="ephyra-rounds-m" x="539.7" y="503" fill="#000000" text-anchor="middle" style="font-size:13px">20</text>
+<line x1="598.6" y1="480" x2="598.6" y2="485" stroke="#000000"/><text class="ephyra-rounds-m" x="598.6" y="503" fill="#000000" text-anchor="middle" style="font-size:13px">24</text>
+<line x1="657.5" y1="480" x2="657.5" y2="485" stroke="#000000"/><text class="ephyra-rounds-m" x="657.5" y="503" fill="#000000" text-anchor="middle" style="font-size:13px">28</text>
+<line x1="716.4" y1="480" x2="716.4" y2="485" stroke="#000000"/><text class="ephyra-rounds-m" x="716.4" y="503" fill="#000000" text-anchor="middle" style="font-size:13px">32</text>
+<line x1="775.3" y1="480" x2="775.3" y2="485" stroke="#000000"/><text class="ephyra-rounds-m" x="775.3" y="503" fill="#000000" text-anchor="middle" style="font-size:13px">36</text>
+<text class="ephyra-rounds-t ephyra-rounds-src" x="38" y="549" fill="#000000">Source: Datadog</text>
+</svg>
