@@ -796,5 +796,5 @@
 <rect x="424.8" y="604" width="16" height="16" rx="2" fill="#45cdf5" stroke="#9b9b9b" stroke-width="0.75"/><text class="ephyra-tree-t" x="446.8" y="616" fill="#000000" style="font-size:13px">41–80%</text>
 <rect x="498.0" y="604" width="16" height="16" rx="2" fill="#008dca" stroke="#9b9b9b" stroke-width="0.75"/><text class="ephyra-tree-t" x="520.0" y="616" fill="#000000" style="font-size:13px">81–100%</text>
 <circle cx="586.4" cy="612" r="4" fill="#ffd1e4" stroke="#e60061" stroke-width="1.25"/><text class="ephyra-tree-t" x="598.4" y="616" fill="#000000" style="font-size:13px">bug</text>
-<text class="ephyra-tree-t ephyra-tree-src" x="38" y="656" fill="#000000">Source: Datadog</text>
+
 </svg>

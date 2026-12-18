@@ -424,5 +424,5 @@
 <line x1="657.5" y1="480" x2="657.5" y2="485" stroke="#000000"/><text class="ephyra-rounds-m" x="657.5" y="503" fill="#000000" text-anchor="middle" style="font-size:13px">28</text>
 <line x1="716.4" y1="480" x2="716.4" y2="485" stroke="#000000"/><text class="ephyra-rounds-m" x="716.4" y="503" fill="#000000" text-anchor="middle" style="font-size:13px">32</text>
 <line x1="775.3" y1="480" x2="775.3" y2="485" stroke="#000000"/><text class="ephyra-rounds-m" x="775.3" y="503" fill="#000000" text-anchor="middle" style="font-size:13px">36</text>
-<text class="ephyra-rounds-t ephyra-rounds-src" x="38" y="549" fill="#000000">Source: Datadog</text>
+
 </svg>
